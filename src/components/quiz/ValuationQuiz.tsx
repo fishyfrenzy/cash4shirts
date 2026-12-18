@@ -1,17 +1,17 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
-import { X, ArrowLeft } from "lucide-react";
+import { X, ArrowLeft, RotateCcw } from "lucide-react";
 import QuizStep from "./QuizStep";
 import QuizResult from "./QuizResult";
-import Button from "@/components/ui/Button";
-import { QuizResponses, QuizStepConfig } from "@/types";
+import { QuizResponses, QuizStepConfig, ShirtType } from "@/types";
 import { trackQuizStep } from "@/lib/tracking";
 
 const quizSteps: QuizStepConfig[] = [
   {
     id: 1,
     question: "What type of shirts do you have?",
+    note: "Select all that apply — you can combine Harley, band, and other vintage tees in one quote.",
     field: "shirtType",
     multiSelect: true,
     options: [
@@ -40,6 +40,7 @@ const quizSteps: QuizStepConfig[] = [
   {
     id: 2,
     question: "What decade(s) are they from?",
+    note: "We buy 1970s–1990s tees nationwide with free prepaid shipping & local pickup in IN and FL.",
     field: "decades",
     multiSelect: true,
     options: [
@@ -67,18 +68,18 @@ const quizSteps: QuizStepConfig[] = [
     options: [
       {
         value: "10_or_less",
-        label: "10 or Less",
-        description: "A small collection",
+        label: "1–10 Shirts",
+        description: "A small collection or single grails",
       },
       {
         value: "20_to_50",
-        label: "20-50 Shirts",
-        description: "A medium collection",
+        label: "11–50 Shirts",
+        description: "A medium closet haul",
       },
       {
         value: "50_plus",
         label: "50+ Shirts",
-        description: "A large collection",
+        description: "A large or estate collection",
       },
     ],
   },
@@ -88,36 +89,60 @@ const quizSteps: QuizStepConfig[] = [
 ];
 
 interface ValuationQuizProps {
-  isOpen: boolean;
-  onClose: () => void;
+  isOpen?: boolean;
+  onClose?: () => void;
+  inline?: boolean;
+  presetType?: ShirtType;
 }
 
-export default function ValuationQuiz({ isOpen, onClose }: ValuationQuizProps) {
+export default function ValuationQuiz({
+  isOpen = false,
+  onClose,
+  inline = false,
+  presetType,
+}: ValuationQuizProps) {
+  const initialState = (preset?: ShirtType): Partial<QuizResponses> =>
+    preset ? { shirtType: [preset] } : {};
+
   const [currentStep, setCurrentStep] = useState(0);
-  const [responses, setResponses] = useState<Partial<QuizResponses>>({});
+  const [responses, setResponses] = useState<Partial<QuizResponses>>(() =>
+    initialState(presetType)
+  );
   const [showResult, setShowResult] = useState(false);
   const quizRef = useRef<HTMLDivElement>(null);
 
-  // Reset quiz when closed
+  // Sync presetType when modal opens with a specific shirt category
   useEffect(() => {
+    if (isOpen || inline) {
+      setResponses((prev) =>
+        prev.shirtType && prev.shirtType.length > 0
+          ? prev
+          : initialState(presetType)
+      );
+    }
+  }, [isOpen, inline, presetType]);
+
+  // Reset modal quiz when closed
+  useEffect(() => {
+    if (inline) return;
     if (!isOpen) {
-      // Delay reset to allow close animation
       const timeout = setTimeout(() => {
         setCurrentStep(0);
-        setResponses({});
+        setResponses(initialState(presetType));
         setShowResult(false);
       }, 300);
       return () => clearTimeout(timeout);
     }
-  }, [isOpen]);
+  }, [isOpen, inline, presetType]);
 
-  // Scroll to top of quiz on step change
+  // Scroll to top on step change
   useEffect(() => {
     quizRef.current?.scrollTo({ top: 0, behavior: "smooth" });
   }, [currentStep, showResult]);
 
-  // Prevent body scroll when quiz is open
+  // Prevent body scroll only when modal is open (not inline mode)
   useEffect(() => {
+    if (inline) return;
     if (isOpen) {
       document.body.style.overflow = "hidden";
     } else {
@@ -126,7 +151,7 @@ export default function ValuationQuiz({ isOpen, onClose }: ValuationQuizProps) {
     return () => {
       document.body.style.overflow = "";
     };
-  }, [isOpen]);
+  }, [isOpen, inline]);
 
   const advanceStep = () => {
     if (currentStep < quizSteps.length - 1) {
@@ -141,7 +166,6 @@ export default function ValuationQuiz({ isOpen, onClose }: ValuationQuizProps) {
     setResponses(newResponses);
     trackQuizStep(currentStep + 1, { [field]: value });
 
-    // For non-multi-select fields, auto-advance
     const currentStepConfig = quizSteps[currentStep];
     if (!currentStepConfig.multiSelect) {
       setTimeout(advanceStep, 300);
@@ -162,13 +186,92 @@ export default function ValuationQuiz({ isOpen, onClose }: ValuationQuizProps) {
 
   const handleReset = () => {
     setCurrentStep(0);
-    setResponses({});
+    setResponses(initialState(presetType));
     setShowResult(false);
   };
 
-  if (!isOpen) return null;
+  if (!inline && !isOpen) return null;
 
   const currentQuizStep = quizSteps[currentStep];
+
+  const quizContent = (
+    <>
+      <div className="sticky top-0 bg-cream border-b border-gray-200 px-4 py-3 md:px-6 md:py-4 flex items-center justify-between z-10 rounded-t-2xl">
+        <div className="flex items-center gap-2 md:gap-4">
+          {(currentStep > 0 || showResult) && (
+            <button
+              type="button"
+              onClick={handleBack}
+              className="p-1.5 md:p-2 hover:bg-gray-100 rounded-lg transition-colors"
+              aria-label="Go back"
+            >
+              <ArrowLeft size={20} className="md:w-6 md:h-6 text-navy" />
+            </button>
+          )}
+          <h2 className="text-lg md:text-xl font-serif font-bold text-navy">
+            Get Your Cash Offer
+          </h2>
+        </div>
+
+        {inline ? (
+          (currentStep > 0 || showResult) && (
+            <button
+              type="button"
+              onClick={handleReset}
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-navy/60 hover:text-navy px-2.5 py-1.5 rounded-lg hover:bg-gray-100 transition-colors"
+            >
+              <RotateCcw size={16} />
+              Start Over
+            </button>
+          )
+        ) : (
+          <button
+            type="button"
+            onClick={onClose}
+            className="p-1.5 md:p-2 hover:bg-gray-100 rounded-lg transition-colors"
+            aria-label="Close"
+          >
+            <X size={20} className="md:w-6 md:h-6 text-navy" />
+          </button>
+        )}
+      </div>
+
+      <div className="p-4 md:p-8">
+        {showResult ? (
+          <QuizResult
+            quizResponses={responses as QuizResponses}
+            onReset={handleReset}
+          />
+        ) : (
+          <QuizStep
+            question={currentQuizStep.question}
+            note={currentQuizStep.note}
+            options={currentQuizStep.options}
+            selectedValue={
+              responses[currentQuizStep.field] ||
+              (currentQuizStep.multiSelect ? [] : null)
+            }
+            onSelect={(value) => handleSelect(currentQuizStep.field, value)}
+            stepNumber={currentStep + 1}
+            totalSteps={quizSteps.length}
+            multiSelect={currentQuizStep.multiSelect}
+            onContinue={currentQuizStep.multiSelect ? handleContinue : undefined}
+          />
+        )}
+      </div>
+    </>
+  );
+
+  if (inline) {
+    return (
+      <div
+        ref={quizRef}
+        className="w-full max-w-2xl mx-auto bg-cream rounded-2xl shadow-lg border border-navy/10 overflow-visible"
+      >
+        {quizContent}
+      </div>
+    );
+  }
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center">
@@ -183,52 +286,7 @@ export default function ValuationQuiz({ isOpen, onClose }: ValuationQuizProps) {
         ref={quizRef}
         className="relative w-full max-w-2xl h-[100dvh] md:h-auto md:max-h-[85vh] m-0 md:m-4 bg-cream md:rounded-2xl shadow-2xl overflow-y-auto"
       >
-        {/* Header - Compact on mobile */}
-        <div className="sticky top-0 bg-cream border-b border-gray-200 px-4 py-3 md:px-6 md:py-4 flex items-center justify-between z-10">
-          <div className="flex items-center gap-2 md:gap-4">
-            {(currentStep > 0 || showResult) && (
-              <button
-                onClick={handleBack}
-                className="p-1.5 md:p-2 hover:bg-gray-100 rounded-lg transition-colors"
-                aria-label="Go back"
-              >
-                <ArrowLeft size={20} className="md:w-6 md:h-6 text-navy" />
-              </button>
-            )}
-            <h2 className="text-lg md:text-xl font-serif font-bold text-navy">
-              Get Your Cash Offer
-            </h2>
-          </div>
-          <button
-            onClick={onClose}
-            className="p-1.5 md:p-2 hover:bg-gray-100 rounded-lg transition-colors"
-            aria-label="Close"
-          >
-            <X size={20} className="md:w-6 md:h-6 text-navy" />
-          </button>
-        </div>
-
-        {/* Content - Less padding on mobile */}
-        <div className="p-4 md:p-8">
-          {showResult ? (
-            <QuizResult
-              quizResponses={responses as QuizResponses}
-              onReset={handleReset}
-            />
-          ) : (
-            <QuizStep
-              question={currentQuizStep.question}
-              note={currentQuizStep.note}
-              options={currentQuizStep.options}
-              selectedValue={responses[currentQuizStep.field] || (currentQuizStep.multiSelect ? [] : null)}
-              onSelect={(value) => handleSelect(currentQuizStep.field, value)}
-              stepNumber={currentStep + 1}
-              totalSteps={quizSteps.length}
-              multiSelect={currentQuizStep.multiSelect}
-              onContinue={currentQuizStep.multiSelect ? handleContinue : undefined}
-            />
-          )}
-        </div>
+        {quizContent}
       </div>
     </div>
   );

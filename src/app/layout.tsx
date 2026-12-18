@@ -4,6 +4,7 @@ import { siteMetadata } from "./metadata";
 import JSONLD from "@/components/seo/JSONLD";
 import { MetaPixel, OpenAIPixelHead } from "@/components/tracking/Pixels";
 import AttributionCapture from "@/components/tracking/AttributionCapture";
+import { QuoteModalProvider } from "@/components/quiz/QuoteModalProvider";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -33,7 +34,7 @@ export default function RootLayout({
       </head>
       <body className={`font-sans min-h-screen`} suppressHydrationWarning>
         <AttributionCapture />
-        {children}
+        <QuoteModalProvider>{children}</QuoteModalProvider>
       </body>
     </html>
   );

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { Trophy, Star, ShieldCheck, ArrowRight } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
+import { useQuoteModal } from "@/components/quiz/QuoteModalProvider";
 import { RecentBuy } from "@/types";
 
 interface RecentBuysProps {
@@ -12,9 +13,25 @@ interface RecentBuysProps {
 export default function RecentBuys({ onStartQuiz }: RecentBuysProps) {
     const [items, setItems] = useState<RecentBuy[]>([]);
     const [loading, setLoading] = useState(true);
+    const { openQuote } = useQuoteModal();
+
+    const handleStart = () => {
+        if (onStartQuiz) {
+            onStartQuiz();
+        } else {
+            openQuote();
+        }
+    };
 
     useEffect(() => {
         async function fetchRecentBuys() {
+            if (
+                !process.env.NEXT_PUBLIC_SUPABASE_URL ||
+                !process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
+            ) {
+                setLoading(false);
+                return;
+            }
             try {
                 const supabase = createClient();
                 const { data, error } = await supabase
@@ -66,7 +83,7 @@ export default function RecentBuys({ onStartQuiz }: RecentBuysProps) {
                     </div>
                     <button
                         type="button"
-                        onClick={onStartQuiz}
+                        onClick={handleStart}
                         className="hidden md:flex items-center gap-2 bg-navy text-white px-6 py-3 rounded-lg font-bold hover:bg-navy/90 transition-all"
                     >
                         What&apos;s Yours Worth? <ArrowRight size={20} />
@@ -138,11 +155,6 @@ export default function RecentBuys({ onStartQuiz }: RecentBuysProps) {
                                     <span className="text-xs font-bold text-navy/40 uppercase tracking-widest">Authenticated</span>
                                 </div>
                             </div>
-
-                            {/* AIO/SEO Hidden Context */}
-                            <div className="sr-only">
-                                Expert valuation factors: {item.technical_details.tag} tag identification, {item.technical_details.stitch} construction, and {item.technical_details.era} era verification. Authentic vintage t-shirt curation.
-                            </div>
                         </div>
                     ))}
                 </div>
@@ -150,7 +162,7 @@ export default function RecentBuys({ onStartQuiz }: RecentBuysProps) {
                 <div className="mt-12 md:hidden">
                     <button
                         type="button"
-                        onClick={onStartQuiz}
+                        onClick={handleStart}
                         className="w-full flex items-center justify-center gap-2 bg-navy text-white px-6 py-4 rounded-lg font-bold hover:bg-navy/90 transition-all"
                     >
                         What&apos;s Yours Worth? <ArrowRight size={20} />

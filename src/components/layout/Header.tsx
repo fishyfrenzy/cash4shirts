@@ -5,6 +5,14 @@ import Link from "next/link";
 import { Phone, Menu, X } from "lucide-react";
 import { BUYER_PHONE_DISPLAY, BUYER_PHONE_TEL } from "@/lib/config";
 
+const navLinks = [
+  { href: "/#how-it-works", label: "How It Works" },
+  { href: "/pricing", label: "What We Pay" },
+  { href: "/compare", label: "Compare" },
+  { href: "/#faq", label: "FAQ" },
+  { href: "/blog", label: "Blog" },
+];
+
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -19,35 +27,20 @@ export default function Header() {
             </span>
           </Link>
 
-          {/* Desktop Navigation - No hamburger, visible links */}
-          <div className="hidden md:flex items-center gap-8">
-            <Link
-              href="#how-it-works"
-              className="text-lg text-navy hover:text-money transition-colors no-underline"
-            >
-              How It Works
-            </Link>
-            <Link
-              href="#about"
-              className="text-lg text-navy hover:text-money transition-colors no-underline"
-            >
-              About Us
-            </Link>
-            <Link
-              href="#faq"
-              className="text-lg text-navy hover:text-money transition-colors no-underline"
-            >
-              FAQ
-            </Link>
-            <Link
-              href="/blog"
-              className="text-lg text-navy hover:text-money transition-colors no-underline"
-            >
-              Blog
-            </Link>
+          {/* Desktop Navigation */}
+          <div className="hidden md:flex items-center gap-7">
+            {navLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="text-lg text-navy hover:text-money transition-colors no-underline"
+              >
+                {link.label}
+              </Link>
+            ))}
           </div>
 
-          {/* Click-to-call — always visible, including on mobile (CLAUDE.md §9) */}
+          {/* Click-to-call — always visible, including on mobile */}
           <div className="flex items-center gap-2">
             <a
               href={`tel:${BUYER_PHONE_TEL}`}
@@ -59,8 +52,9 @@ export default function Header() {
               <span className="sm:hidden">Call</span>
             </a>
 
-            {/* Mobile Menu Button - Only shows on small screens */}
+            {/* Mobile Menu Button */}
             <button
+              type="button"
               className="md:hidden p-2 text-navy"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               aria-label="Toggle menu"
@@ -73,34 +67,23 @@ export default function Header() {
         {/* Mobile Menu */}
         {mobileMenuOpen && (
           <div className="md:hidden py-4 border-t border-gray-100">
-            <div className="flex flex-col gap-4">
+            <div className="flex flex-col gap-3">
+              {navLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className="text-xl text-navy hover:text-money transition-colors no-underline py-2"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  {link.label}
+                </Link>
+              ))}
               <Link
-                href="#how-it-works"
-                className="text-xl text-navy hover:text-money transition-colors no-underline py-2"
+                href="/quote"
+                className="text-xl font-bold text-money no-underline py-2"
                 onClick={() => setMobileMenuOpen(false)}
               >
-                How It Works
-              </Link>
-              <Link
-                href="#about"
-                className="text-xl text-navy hover:text-money transition-colors no-underline py-2"
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                About Us
-              </Link>
-              <Link
-                href="#faq"
-                className="text-xl text-navy hover:text-money transition-colors no-underline py-2"
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                FAQ
-              </Link>
-              <Link
-                href="/blog"
-                className="text-xl text-navy hover:text-money transition-colors no-underline py-2"
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                Blog
+                Get Free Quote
               </Link>
             </div>
           </div>

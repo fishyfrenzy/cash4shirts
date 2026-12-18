@@ -2,13 +2,20 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { ArrowRight, ShieldCheck } from "lucide-react";
+import { ArrowRight, ShieldCheck, MapPin, Truck } from "lucide-react";
 import Button from "@/components/ui/Button";
 import ImageUpload from "./ImageUpload";
 import { QuizResponses } from "@/types";
 import { formatPhoneNumber, getEstimatedValue, getLeadCategory, getValueEstimate } from "@/lib/utils";
 import { getAttribution } from "@/lib/attribution";
 import { US_STATES, LOCAL_STATES } from "@/lib/us-states";
+
+const REFERRAL_OPTIONS = [
+  "ChatGPT / AI",
+  "Google",
+  "Facebook",
+  "Friend / Other",
+] as const;
 
 interface QuizResultProps {
   quizResponses: QuizResponses;
@@ -23,6 +30,7 @@ export default function QuizResult({ quizResponses, onReset }: QuizResultProps) 
   const [phoneNumber, setPhoneNumber] = useState("");
   const [userComments, setUserComments] = useState("");
   const [stateCode, setStateCode] = useState("");
+  const [referralSource, setReferralSource] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -49,6 +57,13 @@ export default function QuizResult({ quizResponses, onReset }: QuizResultProps) 
     }
 
     try {
+      const attribution = getAttribution();
+      const enrichedResponses: QuizResponses = {
+        ...quizResponses,
+        ...(referralSource ? { referralSource } : {}),
+        ...(Object.keys(attribution).length > 0 ? { attribution } : {}),
+      };
+
       // 1. Write the lead (source of truth) + fire Jake/seller notifications.
       const leadRes = await fetch("/api/leads", {
         method: "POST",
@@ -57,7 +72,7 @@ export default function QuizResult({ quizResponses, onReset }: QuizResultProps) 
           fullName: fullName.trim(),
           phoneNumber: phoneNumber.trim(),
           location: stateCode,
-          quizResponses,
+          quizResponses: enrichedResponses,
           images,
           userComments: userComments.trim() || null,
         }),
@@ -181,14 +196,56 @@ export default function QuizResult({ quizResponses, onReset }: QuizResultProps) 
                 </option>
               ))}
             </select>
+            {stateCode && (
+              LOCAL_STATES.includes(stateCode as (typeof LOCAL_STATES)[number]) ? (
+                <div className="mt-2 flex items-start gap-2 rounded-lg bg-money/10 border border-money/25 px-3 py-2 text-sm text-navy">
+                  <MapPin size={18} className="text-money flex-shrink-0 mt-0.5" />
+                  <span>
+                    <strong>Local cash pickup available:</strong> We are based in Indiana &amp; Florida and can meet locally to pay cash on the spot (or send a prepaid shipping label if you prefer).
+                  </span>
+                </div>
+              ) : (
+                <div className="mt-2 flex items-start gap-2 rounded-lg bg-navy/5 border border-navy/15 px-3 py-2 text-sm text-navy">
+                  <Truck size={18} className="text-money flex-shrink-0 mt-0.5" />
+                  <span>
+                    <strong>Free prepaid nationwide shipping:</strong> We email a prepaid, insured shipping label after we agree on an offer and pay same-day upon delivery.
+                  </span>
+                </div>
+              )
+            )}
           </div>
 
           {/* Optional fields — compact so they don't dominate the screen */}
           <div>
             <label className="block text-base font-semibold text-navy/80 mb-1">
-              Photos of your shirts <span className="text-navy/50 font-normal">(optional — helps us quote faster)</span>
+              Photos of your shirts <span className="text-navy/50 font-normal">(optional — front graphic + neck tag helps us quote faster)</span>
             </label>
             <ImageUpload images={images} onImagesChange={setImages} compact />
+          </div>
+
+          <div>
+            <span className="block text-base font-semibold text-navy/80 mb-1.5">
+              How did you find us? <span className="text-navy/50 font-normal">(optional)</span>
+            </span>
+            <div className="flex flex-wrap gap-2">
+              {REFERRAL_OPTIONS.map((option) => {
+                const selected = referralSource === option;
+                return (
+                  <button
+                    key={option}
+                    type="button"
+                    onClick={() => setReferralSource(selected ? "" : option)}
+                    className={`px-3 py-1.5 rounded-full text-sm font-medium border transition-colors ${
+                      selected
+                        ? "bg-navy text-white border-navy"
+                        : "bg-white text-navy/80 border-gray-300 hover:border-money"
+                    }`}
+                  >
+                    {option}
+                  </button>
+                );
+              })}
+            </div>
           </div>
 
           <div>

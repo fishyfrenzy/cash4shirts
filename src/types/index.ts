@@ -16,6 +16,8 @@ export interface QuizResponses {
   decades: ("70s" | "80s" | "90s")[]; // Multi-select
   volume: "10_or_less" | "20_to_50" | "50_plus";
   condition?: "great" | "faded" | "holes"; // Optional — condition step removed for now
+  referralSource?: string;
+  attribution?: Record<string, string>;
 }
 
 // Lead record from database

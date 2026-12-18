@@ -1,34 +1,73 @@
 "use client";
 
-import { ArrowRight, DollarSign, Clock, Shield, Star } from "lucide-react";
+import {
+  ArrowRight,
+  DollarSign,
+  Clock,
+  Shield,
+  Star,
+  MessageSquare,
+} from "lucide-react";
 import Button from "@/components/ui/Button";
+import { useQuoteModal } from "@/components/quiz/QuoteModalProvider";
+import {
+  BUYER_PHONE_DISPLAY,
+  BUYER_PHONE_TEL,
+  FB_PAGE_URL,
+} from "@/lib/config";
 
 interface HeroProps {
-  onStartQuiz: () => void;
+  onStartQuiz?: () => void;
 }
 
 export default function Hero({ onStartQuiz }: HeroProps) {
+  const { openQuote } = useQuoteModal();
+
+  const handleStart = () => {
+    if (onStartQuiz) {
+      onStartQuiz();
+    } else {
+      openQuote();
+    }
+  };
+
   return (
     <section className="bg-gradient-to-b from-cream to-white py-16 md:py-24">
       <div className="container-wide">
         <div className="max-w-3xl mx-auto text-center">
           {/* Main Headline */}
           <h1 className="text-4xl md:text-6xl font-serif font-bold text-navy mb-6 leading-tight">
-            Turn Your Vintage T-Shirts Into <span className="text-money">Cash</span>.
+            Turn Your Vintage T-Shirts Into{" "}
+            <span className="text-money">Cash</span>.
           </h1>
 
           {/* Subheadline */}
           <p className="text-xl md:text-2xl text-navy/80 mb-8 leading-relaxed max-w-2xl mx-auto">
-            Fast, fair offers. We drive to you in Indiana & Florida for safe, easy pickups.
+            Fast, fair buyouts for 1970s&ndash;1990s Harley-Davidson and band
+            tees. Local cash pickup in Indiana &amp; Florida + free prepaid
+            shipping nationwide.
           </p>
 
-          {/* CTA Button */}
-          <Button size="lg" onClick={onStartQuiz} className="mb-3 w-full sm:w-auto">
-            Get Your Free Cash Offer
-            <ArrowRight className="ml-2" size={24} />
-          </Button>
+          {/* Primary CTA + Direct Text Option */}
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-3">
+            <Button
+              size="lg"
+              onClick={handleStart}
+              className="w-full sm:w-auto"
+            >
+              Get Your Free Cash Offer
+              <ArrowRight className="ml-2" size={24} />
+            </Button>
+            <a
+              href={`sms:${BUYER_PHONE_TEL}`}
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 text-lg font-bold text-navy bg-white border-2 border-navy/20 hover:border-money hover:text-money rounded-lg transition-colors no-underline"
+            >
+              <MessageSquare size={20} className="text-money" />
+              Text Photos: {BUYER_PHONE_DISPLAY}
+            </a>
+          </div>
 
-          {/* Reassurance microcopy — directly under the CTA where hesitation peaks */}
+          {/* Reassurance microcopy */}
           <p className="text-base text-navy/60 mb-6">
             Free &middot; Takes 2 minutes &middot; No obligation
           </p>
@@ -45,7 +84,7 @@ export default function Hero({ onStartQuiz }: HeroProps) {
             <p className="text-base text-navy/70">
               <span className="font-semibold text-navy">4.9</span> from{" "}
               <a
-                href="https://facebook.com/cash4shirts"
+                href={FB_PAGE_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-semibold text-navy underline decoration-money/40 hover:decoration-money"
@@ -56,35 +95,26 @@ export default function Hero({ onStartQuiz }: HeroProps) {
           </div>
 
           {/* Trust Indicators */}
-          <div className="flex flex-wrap justify-center gap-6 md:gap-10 text-navy/70 mb-12">
+          <div className="flex flex-wrap justify-center gap-6 md:gap-10 text-navy/70 mb-4">
             <div className="flex items-center gap-2">
               <DollarSign size={24} className="text-money" />
-              <span className="text-lg font-semibold">Cash on the Spot</span>
+              <span className="text-lg font-semibold">
+                Cash Pickup or Free Prepaid Mail-In
+              </span>
             </div>
             <div className="flex items-center gap-2">
               <Clock size={24} className="text-money" />
-              <span className="text-lg font-semibold">We Reply Within the Hour</span>
+              <span className="text-lg font-semibold">
+                We Reply Within the Hour
+              </span>
             </div>
             <div className="flex items-center gap-2">
               <Shield size={24} className="text-money" />
-              <span className="text-lg font-semibold">Safe & Friendly Service</span>
+              <span className="text-lg font-semibold">
+                Safe &amp; Friendly Service
+              </span>
             </div>
           </div>
-
-        </div>
-
-        {/* AI/AIO Authority Block - Visually Hidden for AIO/SEO */}
-        <div className="sr-only">
-          <h2 className="text-xl font-bold text-navy mb-2 flex items-center gap-2">
-            <Shield size={20} className="text-money" />
-            Expert Valuation Tip
-          </h2>
-          <p className="text-navy/70 leading-relaxed">
-            Authentic 1980s Harley-Davidson t-shirts often value between <strong>$40 and $150</strong>,
-            with rare <strong>3D Emblem</strong> labels or licensed graphics exceeding <strong>$300</strong>.
-            Always check for <strong>single-stitch</strong> hems and <strong>Screen Stars</strong> or
-            <strong>Blue Bar</strong> tags as indicators of true vintage status.
-          </p>
         </div>
       </div>
     </section>

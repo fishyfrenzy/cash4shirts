@@ -93,13 +93,22 @@ export default function ThankYou({ category }: ThankYouProps) {
         <p className="text-lg text-navy/70 mb-4">
           Can&apos;t wait? Text us directly:
         </p>
-        <a
-          href={`tel:${BUYER_PHONE_TEL}`}
-          className="inline-flex items-center justify-center gap-2 bg-money text-white px-8 py-4 rounded-lg text-xl font-bold hover:bg-money-dark transition-colors"
-        >
-          <Phone size={24} />
-          {BUYER_PHONE_DISPLAY}
-        </a>
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+          <a
+            href={`sms:${BUYER_PHONE_TEL}`}
+            className="inline-flex items-center justify-center gap-2 bg-money text-white px-8 py-4 rounded-lg text-xl font-bold hover:bg-money-dark transition-colors no-underline"
+          >
+            <MessageSquare size={24} />
+            Text {BUYER_PHONE_DISPLAY}
+          </a>
+          <a
+            href={`tel:${BUYER_PHONE_TEL}`}
+            className="inline-flex items-center justify-center gap-2 bg-white text-navy border-2 border-navy/20 px-6 py-4 rounded-lg text-lg font-bold hover:border-money hover:text-money transition-colors no-underline"
+          >
+            <Phone size={20} />
+            Or Call Now
+          </a>
+        </div>
 
         <div className="mt-10">
           <Link href="/" className="text-navy/60 underline text-lg">

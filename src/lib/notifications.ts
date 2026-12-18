@@ -124,6 +124,17 @@ function sellerSmsBody(local: boolean): string {
 
 function jakeEmailHtml(lead: LeadNotificationInput, estimate: string, local: boolean): string {
   const q = lead.quizResponses;
+  const attr = q.attribution || {};
+  const attrSummary = [
+    q.referralSource ? `Self-reported: ${q.referralSource}` : null,
+    attr.ai_source ? `AI Source: ${attr.ai_source}` : null,
+    attr.utm_source ? `UTM: ${attr.utm_source}${attr.utm_medium ? `/${attr.utm_medium}` : ""}` : null,
+    attr.referrer_domain ? `Referrer: ${attr.referrer_domain}` : null,
+    attr.landing_page ? `Landing: ${attr.landing_page}` : null,
+  ]
+    .filter(Boolean)
+    .join(" | ");
+
   const photos =
     lead.images.length > 0
       ? lead.images
@@ -146,6 +157,7 @@ function jakeEmailHtml(lead: LeadNotificationInput, estimate: string, local: boo
         <tr><td><strong>Decades</strong></td><td>${(q.decades ?? []).join(", ") || "—"}</td></tr>
         <tr><td><strong>Volume</strong></td><td>${q.volume}</td></tr>
         <tr><td><strong>Condition</strong></td><td>${q.condition ?? "—"}</td></tr>
+        ${attrSummary ? `<tr><td><strong>Attribution</strong></td><td>${attrSummary}</td></tr>` : ""}
         <tr><td><strong>Notes</strong></td><td>${lead.userComments || "—"}</td></tr>
       </table>
       <h3>Photos</h3>
