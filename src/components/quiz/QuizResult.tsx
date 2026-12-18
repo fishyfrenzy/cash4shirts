@@ -8,6 +8,7 @@ import ImageUpload from "./ImageUpload";
 import { QuizResponses } from "@/types";
 import { formatPhoneNumber, getEstimatedValue, getLeadCategory, getValueEstimate } from "@/lib/utils";
 import { getAttribution } from "@/lib/attribution";
+import { trackEvent } from "@/lib/tracking";
 import { US_STATES, LOCAL_STATES } from "@/lib/us-states";
 
 const REFERRAL_OPTIONS = [
@@ -317,7 +318,17 @@ export default function QuizResult({ quizResponses, onReset }: QuizResultProps) 
           on screen, regardless of how tall the content above it is. Negative
           margins cancel the modal's content padding for an edge-to-edge bar. */}
       <div className="sticky bottom-0 -mx-4 md:-mx-8 -mb-4 md:-mb-8 bg-cream/95 backdrop-blur-sm border-t border-navy/10 px-4 md:px-8 py-4">
-        <Button size="lg" onClick={() => setStep("details")} className="w-full">
+        <Button
+          size="lg"
+          onClick={() => {
+            trackEvent("quiz_result_view", {
+              category: getLeadCategory(quizResponses),
+              per_shirt: estimate.perShirt,
+            });
+            setStep("details");
+          }}
+          className="w-full"
+        >
           See My Offer & Next Steps
           <ArrowRight className="ml-2" size={24} />
         </Button>

@@ -45,10 +45,11 @@ Right now `src/lib/attribution.ts` already stored UTM params and `oppref` in `se
 
 ### What We Shipped in Code
 - Upgraded `src/lib/attribution.ts` to detect `referrer_domain`, `ai_source` (`chatgpt.com`, `perplexity.ai`, `gemini.google.com`, `claude.ai`, `copilot.microsoft.com`), and `landing_page`.
-- Added optional 1-tap `How did you hear about us?` pills (`ChatGPT / AI`, `Google`, `Facebook`, `Friend / Other`) on `QuizResult.tsx` — zero friction, optional tap.
+- Added optional 1-tap `How did you find us?` pills (`ChatGPT / AI`, `Google`, `Facebook`, `Friend / Other`) on `QuizResult.tsx` — zero friction, optional tap.
 - Attached both into `quizResponses` on `POST /api/leads` and displayed them in lead notification emails (`src/lib/notifications.ts`) and the `/admin` Lead Details modal.
+- Added `<GoogleAnalytics />` (`src/components/tracking/Pixels.tsx` + `src/app/layout.tsx`) and wired `quote_modal_open`, `quiz_step`, `quiz_result_view`, and `generate_lead` into `src/lib/tracking.ts`.
 
-### What to Connect in Vercel / Google (15 Minutes Total)
-1. **Vercel Web Analytics (1 click in Vercel Dashboard):** Zero config, shows top landing pages (`/pricing`, `/sell-harley-shirts`, `/sell-band-shirts`, `/blog/*`) and referrers (`chatgpt.com`, `google.com`, `reddit.com`).
-2. **Google Search Console (`search.google.com/search-console`):** Verify `https://www.cash4shirts.com` via DNS TXT record and submit `https://www.cash4shirts.com/sitemap.xml` immediately after deploying this branch.
-3. **Google Analytics 4 (GA4):** Create a free GA4 property, add `@next/third-parties/google` or a lightweight `<GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />` component, and fire GA4 events inside existing `src/lib/tracking.ts` (`trackQuizStep` and `trackLead`) so Meta Pixel, OpenAI Pixel, and GA4 stay in sync.
+### What to Connect in Vercel / Google (10 Minutes Total)
+1. **Google Analytics 4 (`NEXT_PUBLIC_GA_MEASUREMENT_ID`):** Create a free GA4 property, copy your `G-...` Measurement ID, and add `NEXT_PUBLIC_GA_MEASUREMENT_ID` in Vercel Project Environment Variables — all 4 funnel events (`quote_modal_open`, `quiz_step`, `quiz_result_view`, `generate_lead`) start tracking immediately with zero code changes.
+2. **Vercel Web Analytics (1 click in Vercel Dashboard):** Zero config, shows top landing pages (`/pricing`, `/sell-harley-shirts`, `/sell-band-shirts`, `/indianapolis`, `/florida`, `/sell-estate-collections`, `/blog/*`) and AI referrers.
+3. **Google Search Console (`search.google.com/search-console`):** Verify `https://www.cash4shirts.com` via DNS TXT record and submit `https://www.cash4shirts.com/sitemap.xml` immediately after deploying this branch.

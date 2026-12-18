@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { MapPin, BadgeCheck } from "lucide-react";
 import { SHIRTS_COUNT, SINCE_YEAR, FB_PAGE_URL } from "@/lib/config";
 
@@ -56,24 +57,33 @@ export default function LocalFace() {
 
             {/* Location Badges */}
             <div className="flex flex-wrap gap-4">
-              <div className="flex items-center gap-2 bg-navy/5 px-4 py-2 rounded-full">
+              <Link
+                href="/indianapolis"
+                className="flex items-center gap-2 bg-navy/5 hover:bg-navy/10 px-4 py-2 rounded-full transition-colors no-underline"
+              >
                 <MapPin size={20} className="text-money" />
                 <span className="text-lg font-medium text-navy">
                   Indiana (Local Pickup)
                 </span>
-              </div>
-              <div className="flex items-center gap-2 bg-navy/5 px-4 py-2 rounded-full">
+              </Link>
+              <Link
+                href="/florida"
+                className="flex items-center gap-2 bg-navy/5 hover:bg-navy/10 px-4 py-2 rounded-full transition-colors no-underline"
+              >
                 <MapPin size={20} className="text-money" />
                 <span className="text-lg font-medium text-navy">
                   Florida (Local Pickup)
                 </span>
-              </div>
-              <div className="flex items-center gap-2 bg-money/10 px-4 py-2 rounded-full">
+              </Link>
+              <Link
+                href="/sell-vintage-shirts-by-mail"
+                className="flex items-center gap-2 bg-money/10 hover:bg-money/20 px-4 py-2 rounded-full transition-colors no-underline"
+              >
                 <MapPin size={20} className="text-money" />
                 <span className="text-lg font-medium text-navy">
                   Nationwide (Prepaid Shipping)
                 </span>
-              </div>
+              </Link>
             </div>
           </div>
         </div>

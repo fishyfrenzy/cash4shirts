@@ -8,6 +8,20 @@ declare global {
   interface Window {
     fbq?: (...args: unknown[]) => void;
     oaiq?: (...args: unknown[]) => void;
+    gtag?: (...args: unknown[]) => void;
+  }
+}
+
+/** Fires an optional custom GA4 event when Google Analytics is configured. */
+export function trackEvent(
+  eventName: string,
+  params?: Record<string, unknown>
+): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.gtag?.("event", eventName, params);
+  } catch (err) {
+    console.error("[tracking] gtag event failed:", err);
   }
 }
 
@@ -53,6 +67,14 @@ export function trackLead(event: LeadEvent): void {
   } catch (err) {
     console.error("[tracking] OpenAI measure failed:", err);
   }
+
+  trackEvent("generate_lead", {
+    value: estimatedValue,
+    currency: "USD",
+    category,
+    lead_type: isLocal ? "local" : "ship",
+    transaction_id: eventId,
+  });
 }
 
 // Fires a Meta custom event per quiz step for funnel drop-off analytics.
@@ -66,4 +88,9 @@ export function trackQuizStep(
   } catch (err) {
     console.error("[tracking] QuizStep failed:", err);
   }
+
+  trackEvent("quiz_step", {
+    step_number: stepNumber,
+    ...answers,
+  });
 }

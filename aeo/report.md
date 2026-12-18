@@ -107,9 +107,9 @@ Meanwhile, **you have zero analytics installed**, the homepage was client-render
 See `aeo/fixes/shipped.md` for full file-by-file change notes:
 1. **Crawler & Entity Layer:** Added `robots.ts` (explicitly allowing `OAI-SearchBot`, `ChatGPT-User`, `GPTBot`, `PerplexityBot`, `ClaudeBot`, etc.), `sitemap.ts`, `public/llms.txt`, `opengraph-image.tsx`, fixed `JSONLD.tsx` (`+13172187880`, `/founders.jpg`, US+IN+FL `areaServed`), and `PageSchemas.tsx`.
 2. **Removed Hidden Stuffing:** Deleted all 5 `sr-only` SEO text blocks and replaced them with visible, authoritative copy.
-3. **Five New Commercial & Comparison Pages:** `/pricing`, `/sell-harley-shirts`, `/sell-band-shirts`, `/sell-vintage-shirts-by-mail`, and `/compare` (Cash 4 Shirts vs WyCo Vintage vs Defunkd vs eBay/Depop).
+3. **Eight New Commercial, Local & Estate AEO Pages:** `/pricing`, `/sell-harley-shirts`, `/sell-band-shirts`, `/sell-vintage-shirts-by-mail`, `/sell-estate-collections`, `/indianapolis`, `/florida`, and `/compare` (Cash 4 Shirts vs WyCo Vintage vs Defunkd vs eBay/Depop).
 4. **Upgraded Blog Engine + 3 New Guides:** Full Markdown renderer (`MarkdownContent.tsx`), sorted newest-first, real cover cards + `BlogPosting` JSON-LD + `InlineArticleCTA` + `notFound()`, plus 3 targeted AEO articles (Estate lots, 30s single-stitch/dry rot check, Band/concert tee payouts).
-5. **Easier Funnel + Attribution:** Server-rendered homepage + global `QuoteModalProvider`, dedicated `/quote` page, fixed `11–50 Shirts` range, IN/FL vs nationwide prepaid fulfillment banner, fixed `sms:` CTA in `ThankYou.tsx`, and automatic AI/UTM referrer capture + 1-tap source selector surfaced in lead emails and `/admin`.
+5. **Easier Funnel + Attribution + Ready-to-Use GA4:** Server-rendered homepage + global `QuoteModalProvider`, dedicated `/quote` page, fixed `11–50 Shirts` range, IN/FL vs nationwide prepaid fulfillment banner, fixed `sms:` CTA in `ThankYou.tsx`, automatic AI/UTM referrer capture + 1-tap source selector surfaced in lead emails and `/admin`, and optional GA4 (`NEXT_PUBLIC_GA_MEASUREMENT_ID`) funnel events.
 
 ---
 

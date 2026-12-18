@@ -10,6 +10,7 @@ import {
 } from "react";
 import { useSearchParams } from "next/navigation";
 import ValuationQuiz from "./ValuationQuiz";
+import { trackEvent } from "@/lib/tracking";
 import { ShirtType } from "@/types";
 
 interface QuoteModalContextValue {
@@ -64,6 +65,7 @@ export function QuoteModalProvider({
   const openQuote = useCallback((preset?: ShirtType) => {
     setPresetType(preset);
     setIsOpen(true);
+    trackEvent("quote_modal_open", { preset_type: preset || "none" });
   }, []);
 
   const closeQuote = useCallback(() => {

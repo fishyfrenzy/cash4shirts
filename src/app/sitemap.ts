@@ -41,6 +41,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${SITE_URL}/sell-estate-collections`,
+      lastModified: new Date("2026-12-18"),
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
+      url: `${SITE_URL}/indianapolis`,
+      lastModified: new Date("2026-12-18"),
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
+    {
+      url: `${SITE_URL}/florida`,
+      lastModified: new Date("2026-12-18"),
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
+    {
       url: `${SITE_URL}/compare`,
       lastModified: new Date("2026-12-18"),
       changeFrequency: "monthly",

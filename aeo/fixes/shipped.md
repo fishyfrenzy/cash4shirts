@@ -18,6 +18,9 @@ All code changes below were committed locally on branch `aeo-seo-funnel-upgrade`
 - **`src/app/sell-harley-shirts/page.tsx`**: Dedicated Harley-Davidson & 3D Emblem buyout guide with pre-selected `"harley"` quote CTA.
 - **`src/app/sell-band-shirts/page.tsx`**: Dedicated 1970s–1990s concert/band/metal/grunge buyout guide with pre-selected `"classic_rock"` quote CTA.
 - **`src/app/sell-vintage-shirts-by-mail/page.tsx`**: Dedicated 50-state nationwide free prepaid insured shipping guide.
+- **`src/app/indianapolis/page.tsx`**: Dedicated Indianapolis & Indiana (`(317)`) local cash pickup landing page targeting `p08`.
+- **`src/app/florida/page.tsx`**: Dedicated Florida Harley-Davidson, Daytona Bike Week & band tee cash buyout page targeting `p09`.
+- **`src/app/sell-estate-collections/page.tsx`**: Dedicated 20–100+ shirt estate & bulk cleanout page targeting `p07` and `p20`.
 - **`src/app/compare/page.tsx`**: Honest comparison of Cash 4 Shirts (direct buyout) vs. WyCo Vintage (tiered consignment / 60-day hold) vs. Defunkd (keep-your-shirts consignment up to 90%) vs. eBay / Depop (DIY).
 
 ## 3. Upgraded Blog Engine + 3 New AEO Articles
@@ -36,10 +39,12 @@ All code changes below were committed locally on branch `aeo-seo-funnel-upgrade`
 - **`src/components/sections/Hero.tsx`**, **`src/components/sections/LocalFace.tsx`**, **`src/components/layout/Header.tsx`**, **`src/components/layout/Footer.tsx`**: Foregrounded local IN/FL + nationwide mail-in, fixed relative `/#...` nav links across subpages, added `/pricing` & `/compare` navigation, and added `sms:`/`tel:` CTAs.
 - **`src/components/confirmation/ThankYou.tsx`**: Fixed `"Text us directly"` primary CTA from `tel:` to `sms:` with a secondary `"Or Call Now"` link.
 - **`src/lib/attribution.ts`**, **`src/lib/notifications.ts`**, **`src/app/admin/page.tsx`**: Captured `referrer_domain`, `ai_source`, `utm_*`, and `landing_page`, and surfaced them in buyer lead alert emails and the `/admin` Lead Details modal.
+- **`src/components/tracking/Pixels.tsx`**, **`src/app/layout.tsx`**, **`src/lib/tracking.ts`**, **`QuoteModalProvider.tsx`**, **`QuizResult.tsx`**: Added optional GA4 `<GoogleAnalytics />` (`NEXT_PUBLIC_GA_MEASUREMENT_ID`) firing `quote_modal_open`, `quiz_step`, `quiz_result_view`, and `generate_lead` automatically once configured.
 
 ## 5. Verification Results Observed
 - **`npx tsc --noEmit`:** Exited `0` (zero TypeScript errors).
-- **`npm run build` (`next build` 15.5.9):** Exited `0`, compiling cleanly and generating `32/32` static/SSG pages (`/`, `/quote`, `/pricing`, `/sell-harley-shirts`, `/sell-band-shirts`, `/sell-vintage-shirts-by-mail`, `/compare`, `/blog`, 10 `/blog/[slug]` routes, `/robots.txt`, `/sitemap.xml`, `/opengraph-image`).
+- **`npm run build` (`next build` 15.5.9):** Exited `0`, compiling cleanly and generating `35/35` static/SSG pages (`/`, `/quote`, `/pricing`, `/sell-harley-shirts`, `/sell-band-shirts`, `/sell-vintage-shirts-by-mail`, `/sell-estate-collections`, `/indianapolis`, `/florida`, `/compare`, `/blog`, 10 `/blog/[slug]` routes, `/robots.txt`, `/sitemap.xml`, `/opengraph-image`).
+- **Rendered local server SSR probe (`next start`):** Verified `17` live routes return HTTP `200` with expected `application/ld+json` (`LocalBusiness`, `WebSite`, `FAQPage`, `BreadcrumbList`, `BlogPosting`), canonical links, visible raw-HTML `$40` pricing, `OAI-SearchBot`/`ChatGPT-User`/`PerplexityBot`/`ClaudeBot` in `/robots.txt`, and `404` on `/blog/nonexistent-slug-check`.
 - **`python _openaeo/skills/openaeo/scripts/score_answers.py aeo`:** Exited `0` (`Recommended: 3/24 | first: 2/24 | share of voice: 4.6%`).
 - **`python _openaeo/skills/openaeo/scripts/site_check.py www.cash4shirts.com --crawl 40 --out aeo/site-check.json`:** Exited `0` against current live production (`llms_txt: 404`, `/pricing: 404`, `sitemap urls_counted: 0`, `schema_types: []`, all tested AI crawler user-agents `200`).
 - **Scope guardrails:** `vercel.json` is unmodified (`git diff --stat vercel.json` empty); commits remain local on `aeo-seo-funnel-upgrade` (never pushed or merged to `main`).

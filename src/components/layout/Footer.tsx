@@ -71,6 +71,14 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  href="/sell-estate-collections"
+                  className="text-gray-300 hover:text-white transition-colors no-underline"
+                >
+                  Sell Estate Lots (50+ Shirts)
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/compare"
                   className="text-gray-300 hover:text-white transition-colors no-underline"
                 >
@@ -120,18 +128,27 @@ export default function Footer() {
           <div>
             <h4 className="text-xl font-bold mb-4">Where We Buy</h4>
             <div className="space-y-3 text-base">
-              <div className="flex items-start gap-3 text-gray-300">
+              <Link
+                href="/indianapolis"
+                className="flex items-start gap-3 text-gray-300 hover:text-white transition-colors no-underline"
+              >
                 <MapPin size={18} className="text-money-light mt-1 flex-shrink-0" />
-                <span>Indiana (Local Cash Pickup)</span>
-              </div>
-              <div className="flex items-start gap-3 text-gray-300">
+                <span>Indiana &amp; Indianapolis (Local Cash Pickup)</span>
+              </Link>
+              <Link
+                href="/florida"
+                className="flex items-start gap-3 text-gray-300 hover:text-white transition-colors no-underline"
+              >
                 <MapPin size={18} className="text-money-light mt-1 flex-shrink-0" />
                 <span>Florida (Local Cash Pickup)</span>
-              </div>
-              <div className="flex items-start gap-3 text-gray-300">
+              </Link>
+              <Link
+                href="/sell-vintage-shirts-by-mail"
+                className="flex items-start gap-3 text-gray-300 hover:text-white transition-colors no-underline"
+              >
                 <MapPin size={18} className="text-money-light mt-1 flex-shrink-0" />
                 <span>Nationwide (Free Prepaid Insured Shipping)</span>
-              </div>
+              </Link>
             </div>
           </div>
         </div>

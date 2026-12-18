@@ -2,7 +2,11 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { siteMetadata } from "./metadata";
 import JSONLD from "@/components/seo/JSONLD";
-import { MetaPixel, OpenAIPixelHead } from "@/components/tracking/Pixels";
+import {
+  GoogleAnalytics,
+  MetaPixel,
+  OpenAIPixelHead,
+} from "@/components/tracking/Pixels";
 import AttributionCapture from "@/components/tracking/AttributionCapture";
 import { QuoteModalProvider } from "@/components/quiz/QuoteModalProvider";
 
@@ -31,6 +35,7 @@ export default function RootLayout({
         <OpenAIPixelHead />
         <JSONLD />
         <MetaPixel />
+        <GoogleAnalytics />
       </head>
       <body className={`font-sans min-h-screen`} suppressHydrationWarning>
         <AttributionCapture />

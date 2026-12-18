@@ -5,6 +5,30 @@ import Script from "next/script";
 
 const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID;
 const OPENAI_PIXEL_ID = process.env.NEXT_PUBLIC_OPENAI_PIXEL_ID;
+const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+
+// Google Analytics 4 (gtag.js) — renders only when NEXT_PUBLIC_GA_MEASUREMENT_ID
+// is set in Vercel env vars. Funnel events fire via src/lib/tracking.ts.
+export function GoogleAnalytics() {
+  if (!GA_MEASUREMENT_ID) return null;
+  return (
+    <>
+      <Script
+        src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
+        strategy="afterInteractive"
+      />
+      <Script id="google-analytics" strategy="afterInteractive">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          window.gtag = gtag;
+          gtag('js', new Date());
+          gtag('config', '${GA_MEASUREMENT_ID}', { send_page_view: true });
+        `}
+      </Script>
+    </>
+  );
+}
 
 // OpenAI/ChatGPT Ads pixel — official setup snippet (one per page, in <head>).
 // The conversion event ("registration_completed") fires on the thank-you page
