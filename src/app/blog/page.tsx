@@ -1,19 +1,32 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Calendar, Clock, ArrowRight } from "lucide-react";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import QuoteTriggerButton from "@/components/quiz/QuoteTriggerButton";
+import { BreadcrumbSchema } from "@/components/seo/PageSchemas";
+import { getSortedBlogPosts } from "@/data/blog-posts";
 
-import { blogPosts } from "@/data/blog-posts";
-
-export const metadata = {
-  title: "Blog | Cash 4 Shirts - Vintage T-Shirt Guides & Tips",
+export const metadata: Metadata = {
+  title: "Blog - Vintage T-Shirt Identification & Valuation Guides",
   description:
-    "Expert guides on vintage t-shirt identification, valuation, and selling. Learn about Harley Davidson tees, concert shirts, and more.",
+    "Expert guides on identifying 1970s–1990s Harley-Davidson and concert tees, checking single-stitch hems, testing for dry rot, and valuing estate collections.",
+  alternates: {
+    canonical: "/blog",
+  },
 };
 
 export default function BlogPage() {
+  const posts = getSortedBlogPosts();
+
   return (
     <>
+      <BreadcrumbSchema
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Blog", path: "/blog" },
+        ]}
+      />
       <Header />
 
       <main className="min-h-screen bg-cream">
@@ -24,8 +37,8 @@ export default function BlogPage() {
               The Vintage Tee Blog
             </h1>
             <p className="text-xl text-white/80 max-w-2xl mx-auto">
-              Expert guides on identifying, valuing, and selling vintage
-              t-shirts. Learn from the pros.
+              Expert guides on identifying, authenticating, and selling vintage
+              1970s–1990s Harley-Davidson and band t-shirts.
             </p>
           </div>
         </section>
@@ -34,23 +47,37 @@ export default function BlogPage() {
         <section className="section">
           <div className="container-wide">
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {blogPosts.map((post) => (
+              {posts.map((post) => (
                 <article
                   key={post.slug}
-                  className="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-lg transition-shadow"
+                  className="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-lg transition-shadow flex flex-col"
                 >
-                  {/* Placeholder Image */}
-                  <div className="aspect-video bg-gradient-to-br from-navy/10 to-money/10 flex items-center justify-center">
-                    <span className="text-navy/30 text-lg">[Featured Image]</span>
-                  </div>
+                  <Link href={`/blog/${post.slug}`} className="no-underline block">
+                    {post.featuredImage ? (
+                      <div className="aspect-video overflow-hidden bg-navy/5">
+                        <img
+                          src={post.featuredImage}
+                          alt={post.title}
+                          className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                        />
+                      </div>
+                    ) : (
+                      <div className="aspect-video p-6 bg-gradient-to-br from-navy via-navy to-money/80 text-white flex flex-col justify-between">
+                        <span className="self-start px-3 py-1 bg-white/15 text-cream text-xs font-bold uppercase tracking-wider rounded-full">
+                          {post.category}
+                        </span>
+                        <span className="font-serif text-xl font-bold text-cream line-clamp-2">
+                          {post.title}
+                        </span>
+                      </div>
+                    )}
+                  </Link>
 
-                  <div className="p-6">
-                    {/* Category */}
-                    <span className="inline-block px-3 py-1 bg-money/10 text-money-dark text-sm font-medium rounded-full mb-3">
+                  <div className="p-6 flex-1 flex flex-col">
+                    <span className="inline-block self-start px-3 py-1 bg-money/10 text-money-dark text-sm font-medium rounded-full mb-3">
                       {post.category}
                     </span>
 
-                    {/* Title */}
                     <h2 className="text-xl font-bold text-navy mb-2 line-clamp-2">
                       <Link
                         href={`/blog/${post.slug}`}
@@ -60,12 +87,10 @@ export default function BlogPage() {
                       </Link>
                     </h2>
 
-                    {/* Excerpt */}
-                    <p className="text-navy/70 mb-4 line-clamp-3">
+                    <p className="text-navy/70 mb-4 line-clamp-3 flex-1">
                       {post.excerpt}
                     </p>
 
-                    {/* Meta */}
                     <div className="flex items-center gap-4 text-sm text-navy/50">
                       <span className="flex items-center gap-1">
                         <Calendar size={14} />
@@ -81,10 +106,9 @@ export default function BlogPage() {
                       </span>
                     </div>
 
-                    {/* Read More Link */}
                     <Link
                       href={`/blog/${post.slug}`}
-                      className="inline-flex items-center gap-2 mt-4 text-money font-medium hover:gap-3 transition-all no-underline"
+                      className="inline-flex items-center gap-2 mt-4 text-money font-semibold hover:gap-3 transition-all no-underline"
                     >
                       Read Article
                       <ArrowRight size={18} />
@@ -103,16 +127,12 @@ export default function BlogPage() {
               Ready to Sell Your Vintage Tees?
             </h2>
             <p className="text-xl text-navy/70 mb-8">
-              Put your newfound knowledge to use. Get a free cash offer for your
-              collection today.
+              Get a free cash offer in 2 minutes &mdash; local pickup in
+              Indiana &amp; Florida or free prepaid shipping nationwide.
             </p>
-            <Link
-              href="/"
-              className="btn-primary inline-flex items-center gap-2"
-            >
+            <QuoteTriggerButton size="lg">
               Get Your Free Quote
-              <ArrowRight size={20} />
-            </Link>
+            </QuoteTriggerButton>
           </div>
         </section>
       </main>

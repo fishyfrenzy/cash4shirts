@@ -6,6 +6,9 @@
 // ⚠️ Confirm before launch:
 // - SHIRTS_COUNT / SINCE_YEAR: used in the "Bought over N shirts… since YEAR" badge.
 
+export const SITE_URL = "https://www.cash4shirts.com";
+export const CONTACT_EMAIL = "hello@cash4shirts.com";
+
 export const BUYER_PHONE_DISPLAY = "(317) 218-7880";
 export const BUYER_PHONE_TEL = "+13172187880";
 

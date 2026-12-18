@@ -1,3 +1,5 @@
+import type { ShirtType } from "@/types";
+
 export interface BlogPost {
     slug: string;
     title: string;
@@ -6,8 +8,16 @@ export interface BlogPost {
     readTime: string;
     category: string;
     content: string;
+    featuredImage?: string;
+    ctaPreset?: ShirtType;
     seoTitle?: string;
     seoDescription?: string;
+}
+
+export function getSortedBlogPosts(): BlogPost[] {
+    return [...blogPosts].sort(
+        (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
+    );
 }
 
 export const blogPosts: BlogPost[] = [
@@ -275,6 +285,8 @@ If a deal looks too good to be true, it is. A $20 Iron Maiden shirt from 1982 is
         date: "2026-01-20",
         readTime: "5 min read",
         category: "Valuation Guides",
+        featuredImage: "/images/blog/hanes-vs-3d-emblem.jpg",
+        ctaPreset: "harley",
         seoTitle: "Hanes vs 3D Emblem: Vintage Harley Shirt Value Guide | Cash4Shirts",
         seoDescription: "Protect yourself from selling a $500 shirt for $20. Detailed guide on identifying 3D Emblem vs Hanes Beefy-T tags on vintage Harley Davidson t-shirts.",
         content: `
@@ -310,11 +322,11 @@ Their designs didn't look like cartoons; they looked like paintings. They featur
 
 ### How to Identify It
 *   **The Tag:** The tag will usually be black with gold embroidery that explicitly reads **"3D Emblem."**
-*   **The Fabric:** Unlike the thick Hanes shirts, 3D Emblem shirts are often a **50/50 blend** (50% cotton, 50% polyester). They feel thinner, softer, and "slinky."[1]
+*   **The Fabric:** Unlike the thick Hanes shirts, 3D Emblem shirts are often a **50/50 blend** (50% cotton, 50% polyester). They feel thinner, softer, and slightly silky compared to heavy 100% cotton blanks.
 *   **The Date:** Look for a copyright date under the graphic. The "Golden Era" for these shirts is **1987–1993**.
 
 ### What Is It Worth?
-This is the jackpot. Because 3D Emblem lost their license with Harley-Davidson in 1994, these shirts are finite. A genuine 3D Emblem shirt in good condition can sell for **$200 to $500+** for rare designs like the "Confederate Hog" or specific "Easyriders" collaborations.[2]
+This is the jackpot. Because 3D Emblem lost their license with Harley-Davidson in 1994, these shirts are finite. A genuine 3D Emblem shirt in good condition can bring **$200 to $500+** for rare designs like the "Confederate Hog" or specific "Easyriders" collaborations.
 
 ## 3. The "Hidden" Treasure: 3D Art on Hanes Tags
 
@@ -342,5 +354,131 @@ These "hybrid" shirts are often just as valuable as the ones with the official 3
 
 *We handle the authentication for you. When you sell to Cash 4 Shirts, you get peace of mind and fast cash.*
   `,
+    },
+    {
+        slug: "how-to-sell-inherited-vintage-tshirt-estate-collection",
+        title: "How to Sell an Inherited Vintage T-Shirt Estate Collection Without Getting Scammed",
+        excerpt: "Found 20, 50, or 100+ old Harley and concert shirts in a family cleanout? Learn why you shouldn't wash them yet, what a bulk lot is worth, and how to sell safely.",
+        date: "2026-03-10",
+        readTime: "6 min read",
+        category: "Selling Strategy",
+        ctaPreset: "classic_rock",
+        seoTitle: "How to Sell an Inherited Vintage T-Shirt Estate Collection",
+        seoDescription: "Step-by-step guide to selling 20 to 100+ inherited vintage Harley and concert t-shirts safely without washing damage, eBay scams, or lowball thrift offers.",
+        content: `
+## First Rule: Do Not Wash or Donate Anything Yet
+
+When clearing out an estate or closet in Indiana, Florida, or anywhere across the country, it is tempting to run every musty box of old shirts through the washing machine or toss faded shirts into a donation bag. **Stop before you wash a single black shirt.**
+
+Two of the most expensive mistakes families make with inherited collections:
+- **Washing deadstock black cotton:** Unworn 1980s and 1990s black concert tees can develop **dry rot** from sulfur-based black dyes breaking down cotton fibers over decades. Throwing a crisp, unworn vintage black shirt in water can literally disintegrate it into shreds.
+- **Throwing away faded or pinholed shirts:** Natural sun-fading, cracked ink, and collar wear often *increase* desirability on genuine 1970s–1990s rock, metal, grunge, and Harley-Davidson tees.
+
+## What Is a Box of 30 to 50+ Vintage Shirts Worth?
+
+Every collection is priced around the specific bands, graphics, tags, and sizes inside, but most estate boxes fall into three realistic tiers:
+
+| Collection Tier | Typical Wholesale / Direct Buyout Range | What Typically Appears Inside |
+| :--- | :--- | :--- |
+| **Blind / Mixed Lot (30 tees)** | $300 – $600 (~$10–$20/shirt) | Unverified mix with common dealer logos or post-2000s merch |
+| **Verified Vintage Lot (30 tees)** | $600 – $1,500+ (~$20–$50+/shirt) | 1980s–1990s single-stitch Harley, rock, metal, or graphic tees in wearable L/XL |
+| **Heavy-Hitter Estate Vault** | $1,500 – Several Thousand+ | Original 3D Emblem Harleys, 70s tour shirts, rare 90s grunge/metal/rap grails |
+
+Want to check per-shirt estimates first? View our [published direct buyout price ranges](/pricing) before sending photos.
+
+## Direct Buyout vs. Consignment vs. Selling Solo on eBay
+
+1. **Direct Cash Buyout (Fastest & Zero Return Risk):** You lay shirts out flat for quick group and collar-tag photos, receive a transparent lump-sum or itemized offer within the hour, and get paid in person (Indiana & Florida) or via free prepaid insured shipping anywhere in the US.
+2. **Vintage Consignment (Higher Commission, Longer Wait):** Services like WyCo Vintage require shipping shirts out on hold (often 60+ days before returning unsold pieces) and pay out as items sell individually, while keep-in-hand collector networks like Defunkd require you to store, photograph, and ship each buyer order yourself. See our [full comparison guide](/compare).
+3. **Selling Individually on eBay or Depop:** Pays maximum gross retail on single $400+ grails, minus ~13%+ platform fees, packaging supplies, months of waiting, and switch-and-return chargeback risk.
+
+## 4 Anti-Scam Rules for Inherited Collections
+
+- **Never accept overpayments or go off-platform:** Anyone asking to split checks or buy outside verified channels via screenshots is running a payment-reversal scam.
+- **Avoid "blind" dumpster offers:** Before selling an entire closet flat-rate for $2 a shirt to a general estate cleanout liquidator, photograph the **front graphics and neck tags** so rare [3D Emblem](/blog/hanes-vs-3d-emblem-value-guide) or 90s tour pieces are quoted fairly.
+- **Document before shipping:** Photograph the spread of shirts laid out together before sealing a prepaid parcel.
+- **Skip mall consignment chains for 70s–90s pieces:** General buy-sell-trade mall stores price by everyday mall brands, not single-stitch concert provenance.
+        `,
+    },
+    {
+        slug: "single-stitch-check-30-second-guide",
+        title: "Single-Stitch & Dry Rot Check: The 30-Second Vintage T-Shirt Test",
+        excerpt: "Learn how to spot authentic single-stitch sleeve hems, read vintage collar tags, and safely run the dry rot pinch test before washing or listing old black tees.",
+        date: "2026-03-24",
+        readTime: "4 min read",
+        category: "Authentication",
+        ctaPreset: "harley",
+        seoTitle: "Single-Stitch Check & Dry Rot Test: 30-Second Vintage Tee Guide",
+        seoDescription: "How to tell if an old Harley or concert shirt is single-stitch and test stored vintage black cotton for dry rot in 30 seconds without ruining the fabric.",
+        content: `
+## Step 1: Check the Sleeve and Bottom Hem (10 Seconds)
+
+Flip the edge of the **sleeve cuff** or **bottom hem** toward bright light:
+- **Single-Stitch (Pre-1994 Standard):** One clean horizontal line of stitching runs along the outside edge (and inside chain/overlock loop on the back). Almost all authentic 1970s and 1980s US-made Harley-Davidson and concert tees are single-stitch.
+- **Double-Stitch (Post-1994 Standard):** Two parallel rows of straight stitching side-by-side. Exceptions exist in mid-to-late 1990s Brockum, Giant, and European tour blanks, so always double-check the collar tag next.
+
+## Step 2: Read the Neck Tag & Origin (10 Seconds)
+
+Tags carry stronger provenance than stitching alone. Look for:
+- **3D Emblem / Holoubek (Late 1970s–Early 1990s):** Iconic Fort Worth Harley-Davidson studio tags commanding serious collector premiums.
+- **Hanes Beefy-T & Fifty-Fifty (Made in U.S.A.):** Heavy 100% cotton or soft 50/50 dealer blanks.
+- **Screen Stars / Screen Stars Best (1980s–Early 1990s):** Thin paper-soft cotton-poly blend prized on rock, biker, and promotional shirts.
+- **Champion Blue Bar, Sportswear, Brockum, Giant, Tennessee River:** Classic rock, metal, and grunge tour tags from the 1970s–1990s.
+- **Printed Tagless Collars / "Made in Honduras or Nicaragua":** Usually 2000s–2020s modern reprints with minimal collector value.
+
+## Step 3: Run the Dry Rot Pinch Test on Crisp Black Tees (10 Seconds)
+
+Dry rot is an acidic breakdown of cellulose fibers caused by moisture and older sulfur-based black dyes—most common on **unworn ("deadstock") vintage black shirts** with original tags or glossy factory ink.
+
+### Visual & Scent Warning Signs
+- Unusually crisp, unworn black fabric paired with a faint sour, chemical, or sweet storage odor.
+- Fine powdery black dust or glossy sheen along fold lines.
+
+### Safe Pinch-and-Tug Stress Test
+1. **Never yank wide across the chest graphic**—that can stretch healthy vintage seams.
+2. Pick a low-risk seam like the **bottom waist hem, sleeve cuff, or inside collar edge**.
+3. Pinch a small fold of cotton firmly between thumb and forefinger and give a **quick, gentle tug**.
+4. **Healthy cotton** flexes cleanly and resists. **Dry-rotted cotton** shears effortlessly like wet tissue paper.
+
+Found authentic single-stitch pieces or unsure about a stack? Text front and neck-tag photos to [(317) 218-7880](sms:+13172187880) or start our [2-minute quote form](/quote).
+        `,
+    },
+    {
+        slug: "vintage-band-concert-tshirt-value-guide",
+        title: "1970s–1990s Band & Concert T-Shirt Value Guide (What Direct Buyers Actually Pay)",
+        excerpt: "What are old Led Zeppelin, Metallica, Nirvana, and 80s rock tour shirts really worth to a cash buyer? See tier payouts, tour-back premiums, and why holes are okay.",
+        date: "2026-04-08",
+        readTime: "6 min read",
+        category: "Valuation Guides",
+        ctaPreset: "90s_band",
+        seoTitle: "1970s–1990s Band & Concert T-Shirt Value Guide | Cash 4 Shirts",
+        seoDescription: "Real buyout payout ranges for vintage 70s, 80s, and 90s band and concert t-shirts. Compare tour-date backs, tag eras, condition tolerance, and fast selling options.",
+        content: `
+## What Vintage Band Tees Bring from Direct Buyers
+
+Unlike active asking prices you see online (where hopeful sellers list common tees for $300 and sit unsold for years), direct cash offers reflect **real eBay sold comps** minus resale time, condition risk, and marketplace fees—typically around **40% to 60% of realistic clean market value** for bulk or instant payouts.
+
+Here is where our typical **per-shirt buyout ranges** sit at Cash 4 Shirts (see our complete [What We Pay guide](/pricing)):
+
+| Band / Era Category | Typical Direct Cash Offer | Key Examples & Value Drivers |
+| :--- | :--- | :--- |
+| **1970s Classic Rock & Tour Tees** | $50 – $100+ (rare pieces higher) | Led Zeppelin, Black Sabbath, Rolling Stones, Queen, Pink Floyd on Screen Stars / Sportswear tags |
+| **1980s Classic Rock & Heavy Metal** | $40 – $70+ per shirt | Metallica, Iron Maiden, AC/DC, Ozzy, Guns N' Roses, Motley Crue with back tour dates |
+| **1990s Alt, Grunge, Metal & Rap** | $40 – $250+ per shirt | Nirvana, Soundgarden, Alice in Chains, Tool, Smashing Pumpkins, 90s hip-hop (Brockum / Giant / Fruit of the Loom) |
+| **Common Stadium Rock / Blank Backs** | $20 – $40+ per shirt | High-production 80s/90s concert merch without tour itinerary backs |
+
+## 4 Details That Double a Concert Shirt's Value
+
+1. **Full Tour Dates on the Back:** Shirts printed with actual city lists and concert dates routinely sell for 1.5x to 3x more than front-only prints or parking-lot bootlegs.
+2. **Wearable Boxy Sizing (Large & XL):** Vintage sizes shrink over time; boxy L and XL measurements (*21"–24" pit-to-pit*) attract the strongest buyer demand.
+3. **Licensed Copyright Year Under the Print:** Look for crisp dates like \`© 1986 Metallica\` or \`© 1992 Nirvana\` matching authentic period tags—not modern Hot Topic or Bravado neck prints.
+4. **Honest Patina Beats Fake "Mint":** Soft sun-fading, broken-in charcoal fade, subtle print cracking, and even small pinholes or frayed collars are welcomed by collectors on authentic 80s metal and 90s grunge pieces.
+
+## Best Ways to Cash Out Concert Shirts Without Hassle
+
+- **Want fastest cash with zero eBay fees or buyer returns?** Sell directly via our [Band & Concert Shirt Buyout page](/sell-band-shirts) or mail everything nationwide using our [free prepaid insured shipping labels](/sell-vintage-shirts-by-mail).
+- **Live in Indiana or Florida?** We can meet locally and pay cash on the spot for single stacks or entire closets.
+- **Holding a single museum-grade $1,000+ tour grail?** Read our honest comparison of [Cash 4 Shirts vs. WyCo Vintage vs. Defunkd vs. eBay](/compare) before choosing buyout vs. consignment.
+        `,
     },
 ];
