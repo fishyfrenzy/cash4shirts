@@ -19,13 +19,26 @@ export function isLocalLocation(location: string): boolean {
 // inherently 90s; Other Vintage is flat.
 type PriceRange = [min: number, max: number];
 
-const PRICING: Record<string, { byDecade?: Record<string, PriceRange>; flat?: PriceRange }> = {
+export const PRICING: Record<string, { byDecade?: Record<string, PriceRange>; flat?: PriceRange }> = {
   harley: { byDecade: { "70s": [40, 100], "80s": [20, 50], "90s": [10, 30] } },
   classic_rock: { byDecade: { "70s": [50, 100], "80s": [40, 70], "90s": [30, 60] } },
   // 90s Band Tees are 90s by definition — wide range, can hit grails.
   "90s_band": { flat: [40, 250] },
   other: { flat: [15, 30] },
 };
+
+/** Formats a single category/decade direct buyout range for public pricing tables. */
+export function formatBuyoutRange(
+  type: "harley" | "classic_rock" | "90s_band" | "other",
+  decade?: "70s" | "80s" | "90s"
+): string {
+  const entry = PRICING[type] ?? PRICING.other;
+  const pair: PriceRange =
+    (decade ? entry.byDecade?.[decade] : undefined) ??
+    entry.flat ??
+    [15, 30];
+  return `$${pair[0]} – $${pair[1]}+`;
+}
 
 // Per-shirt range for one type across the selected decades.
 function perShirtRange(type: string, decades: string[]): PriceRange {

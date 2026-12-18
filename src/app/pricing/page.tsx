@@ -5,7 +5,7 @@ import Footer from "@/components/layout/Footer";
 import InlineArticleCTA from "@/components/quiz/InlineArticleCTA";
 import QuoteTriggerButton from "@/components/quiz/QuoteTriggerButton";
 import { BreadcrumbSchema, FaqSchema } from "@/components/seo/PageSchemas";
-import { PRICING } from "@/lib/utils";
+import { formatBuyoutRange } from "@/lib/utils";
 import { BUYER_PHONE_DISPLAY, BUYER_PHONE_TEL } from "@/lib/config";
 
 export const metadata: Metadata = {
@@ -20,42 +20,42 @@ export const metadata: Metadata = {
 const priceRows = [
   {
     category: "Harley-Davidson (1970s)",
-    range: `$${PRICING.harley["70s"][0]} – $${PRICING.harley["70s"][1]}+`,
+    range: formatBuyoutRange("harley", "70s"),
     examples: "Early winged-wheel prints, Champion Blue Bar tags, rare dealership backs",
   },
   {
     category: "Harley-Davidson (1980s)",
-    range: `$${PRICING.harley["80s"][0]} – $${PRICING.harley["80s"][1]}+`,
+    range: formatBuyoutRange("harley", "80s"),
     examples: "Standard dealer prints start here; 3D Emblem & Holoubek tags quote significantly higher",
   },
   {
     category: "Harley-Davidson (1990s)",
-    range: `$${PRICING.harley["90s"][0]} – $${PRICING.harley["90s"][1]}+`,
+    range: formatBuyoutRange("harley", "90s"),
     examples: "Single-stitch early 90s rally tees (Sturgis, Daytona) & Hanes Beefy-T Made in USA",
   },
   {
     category: "Classic Rock & Tour Tees (1970s)",
-    range: `$${PRICING.classic_rock["70s"][0]} – $${PRICING.classic_rock["70s"][1]}+`,
+    range: formatBuyoutRange("classic_rock", "70s"),
     examples: "Led Zeppelin, Rolling Stones, Pink Floyd, Black Sabbath, Queen",
   },
   {
     category: "Classic Rock & Metal (1980s)",
-    range: `$${PRICING.classic_rock["80s"][0]} – $${PRICING.classic_rock["80s"][1]}+`,
+    range: formatBuyoutRange("classic_rock", "80s"),
     examples: "Metallica, Iron Maiden, AC/DC, Ozzy Osbourne, Def Leppard, Guns N' Roses",
   },
   {
     category: "Classic Rock (1990s)",
-    range: `$${PRICING.classic_rock["90s"][0]} – $${PRICING.classic_rock["90s"][1]}+`,
+    range: formatBuyoutRange("classic_rock", "90s"),
     examples: "90s world tour merch, Pink Floyd Division Bell, Grateful Dead liquid blue/tour",
   },
   {
     category: "90s Alt, Grunge, Metal & Rap",
-    range: `$${PRICING["90s_band"].flat[0]} – $${PRICING["90s_band"].flat[1]}+`,
+    range: formatBuyoutRange("90s_band"),
     examples: "Nirvana, Soundgarden, Alice in Chains, Tool, Smashing Pumpkins, 90s hip-hop",
   },
   {
     category: "Other Authentic Vintage Tees (70s–90s)",
-    range: `$${PRICING.other.flat[0]} – $${PRICING.other.flat[1]}+`,
+    range: formatBuyoutRange("other"),
     examples: "Vintage sports, NASCAR, movie promos, single-stitch novelty & advertising",
   },
 ];

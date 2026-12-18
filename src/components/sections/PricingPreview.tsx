@@ -1,42 +1,42 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { PRICING } from "@/lib/utils";
+import { formatBuyoutRange } from "@/lib/utils";
 import QuoteTriggerButton from "@/components/quiz/QuoteTriggerButton";
 
 const pricingRows = [
   {
     category: "Harley-Davidson (1970s)",
-    range: `$${PRICING.harley["70s"][0]} – $${PRICING.harley["70s"][1]}+ / shirt`,
+    range: `${formatBuyoutRange("harley", "70s")} / shirt`,
     notes: "Early winged logos, Made in USA Champion/Hanes tags, dealer prints",
   },
   {
     category: "Harley-Davidson (1980s)",
-    range: `$${PRICING.harley["80s"][0]} – $${PRICING.harley["80s"][1]}+ / shirt`,
+    range: `${formatBuyoutRange("harley", "80s")} / shirt`,
     notes: "3D Emblem & Holoubek tags, skulls, wolves & rally backs quote higher",
   },
   {
     category: "Harley-Davidson (1990s)",
-    range: `$${PRICING.harley["90s"][0]} – $${PRICING.harley["90s"][1]}+ / shirt`,
+    range: `${formatBuyoutRange("harley", "90s")} / shirt`,
     notes: "Early single-stitch & desirable city/state dealership back graphics",
   },
   {
     category: "Classic Rock & Metal (1970s)",
-    range: `$${PRICING.classic_rock["70s"][0]} – $${PRICING.classic_rock["70s"][1]}+ / shirt`,
+    range: `${formatBuyoutRange("classic_rock", "70s")} / shirt`,
     notes: "Original tour dates, Screen Stars / Sportswear tags (rare grails higher)",
   },
   {
     category: "Classic Rock & Metal (1980s)",
-    range: `$${PRICING.classic_rock["80s"][0]} – $${PRICING.classic_rock["80s"][1]}+ / shirt`,
+    range: `${formatBuyoutRange("classic_rock", "80s")} / shirt`,
     notes: "Metallica, Iron Maiden, AC/DC, Pink Floyd, Led Zeppelin, Ozzy, etc.",
   },
   {
     category: "90s Alt, Grunge, Metal & Rap",
-    range: `$${PRICING["90s_band"].flat[0]} – $${PRICING["90s_band"].flat[1]}+ / shirt`,
+    range: `${formatBuyoutRange("90s_band")} / shirt`,
     notes: "Nirvana, Soundgarden, Tool, Smashing Pumpkins, 90s hip-hop, Brockum/Giant tags",
   },
   {
     category: "Other Vintage Graphics (70s–90s)",
-    range: `$${PRICING.other.flat[0]} – $${PRICING.other.flat[1]}+ / shirt`,
+    range: `${formatBuyoutRange("other")} / shirt`,
     notes: "Vintage sports, beer/promo, NASCAR, movie, cartoon, single-stitch",
   },
 ];

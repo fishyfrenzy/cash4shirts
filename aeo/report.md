@@ -85,6 +85,9 @@ Meanwhile, **you have zero analytics installed**, the homepage was client-render
 3. Missing `robots.ts`, `sitemap.ts`, `llms.txt`, `metadataBase`, canonical URLs, `/og-image.jpg`, and `/logo.png`.
 4. `src/app/blog/[slug]/page.tsx` rendered raw markdown (`**`, `[links]`, `| tables |`) via `\n` splitting, served HTTP 200 soft-404s on invalid slugs, showed literal `[Featured Image]`/`[Blog Image]` placeholders, and didn't sort newest-first.
 5. `FAQ.tsx` Answer #7 conflicted on FL vs IN payment methods and omitted nationwide prepaid shipping clarity.
+6. **Live Production `site_check.py www.cash4shirts.com` Crawl Confirmation:**
+   - All major AI crawlers (`OAI-SearchBot`, `ChatGPT-User`, `GPTBot`, `PerplexityBot`, `ClaudeBot`, `Googlebot`, `Bingbot`) returned HTTP `200` (no CDN blocks detected).
+   - Confirmed live gaps on production: `/llms.txt` returned `404`, `/pricing` returned `404`, `/sitemap.xml` counted `0` URLs, and `schema_types` detected `[]` on live `https://www.cash4shirts.com/`. All four are fixed on `aeo-seo-funnel-upgrade`.
 
 ---
 

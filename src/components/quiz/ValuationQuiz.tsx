@@ -248,7 +248,7 @@ export default function ValuationQuiz({
             note={currentQuizStep.note}
             options={currentQuizStep.options}
             selectedValue={
-              responses[currentQuizStep.field] ||
+              (responses[currentQuizStep.field] as string | string[] | undefined) ||
               (currentQuizStep.multiSelect ? [] : null)
             }
             onSelect={(value) => handleSelect(currentQuizStep.field, value)}

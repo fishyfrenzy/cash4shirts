@@ -36,3 +36,10 @@ All code changes below were committed locally on branch `aeo-seo-funnel-upgrade`
 - **`src/components/sections/Hero.tsx`**, **`src/components/sections/LocalFace.tsx`**, **`src/components/layout/Header.tsx`**, **`src/components/layout/Footer.tsx`**: Foregrounded local IN/FL + nationwide mail-in, fixed relative `/#...` nav links across subpages, added `/pricing` & `/compare` navigation, and added `sms:`/`tel:` CTAs.
 - **`src/components/confirmation/ThankYou.tsx`**: Fixed `"Text us directly"` primary CTA from `tel:` to `sms:` with a secondary `"Or Call Now"` link.
 - **`src/lib/attribution.ts`**, **`src/lib/notifications.ts`**, **`src/app/admin/page.tsx`**: Captured `referrer_domain`, `ai_source`, `utm_*`, and `landing_page`, and surfaced them in buyer lead alert emails and the `/admin` Lead Details modal.
+
+## 5. Verification Results Observed
+- **`npx tsc --noEmit`:** Exited `0` (zero TypeScript errors).
+- **`npm run build` (`next build` 15.5.9):** Exited `0`, compiling cleanly and generating `32/32` static/SSG pages (`/`, `/quote`, `/pricing`, `/sell-harley-shirts`, `/sell-band-shirts`, `/sell-vintage-shirts-by-mail`, `/compare`, `/blog`, 10 `/blog/[slug]` routes, `/robots.txt`, `/sitemap.xml`, `/opengraph-image`).
+- **`python _openaeo/skills/openaeo/scripts/score_answers.py aeo`:** Exited `0` (`Recommended: 3/24 | first: 2/24 | share of voice: 4.6%`).
+- **`python _openaeo/skills/openaeo/scripts/site_check.py www.cash4shirts.com --crawl 40 --out aeo/site-check.json`:** Exited `0` against current live production (`llms_txt: 404`, `/pricing: 404`, `sitemap urls_counted: 0`, `schema_types: []`, all tested AI crawler user-agents `200`).
+- **Scope guardrails:** `vercel.json` is unmodified (`git diff --stat vercel.json` empty); commits remain local on `aeo-seo-funnel-upgrade` (never pushed or merged to `main`).
