@@ -1,0 +1,89 @@
+{
+  "brand": "Cash 4 Shirts",
+  "aliases": [
+    "Cash4Shirts",
+    "cash4shirts.com",
+    "www.cash4shirts.com"
+  ],
+  "domain": "cash4shirts.com",
+  "sells": "direct cash buyouts for vintage 1970s-1990s Harley-Davidson and band/concert t-shirts nationwide via free prepaid shipping and local in-person pickup in Indiana and Florida",
+  "description": "Cash 4 Shirts buys authentic vintage 1970s-1990s Harley-Davidson, classic rock, metal, grunge, and graphic t-shirts directly from owners and estates with fast quotes, free prepaid shipping nationwide, and cash pickup in Indiana and Florida.",
+  "buyers": "original shirt owners, estate cleanout families, and vintage collectors looking to sell 1970s-1990s Harley-Davidson or concert tees quickly without eBay fees or listing hassle",
+  "market": "US",
+  "devtool": false,
+  "audiences": [
+    {
+      "title": "Original shirt owners",
+      "blurb": "people clearing out closets of 70s-90s Harley-Davidson or concert tees who want fast cash without managing eBay listings"
+    },
+    {
+      "title": "Estate and bulk collection sellers",
+      "blurb": "families or pickers selling 20 to 100+ vintage tees in one transaction"
+    },
+    {
+      "title": "Indiana and Florida local sellers",
+      "blurb": "sellers in Indiana or Florida who prefer in-person pickup and cash on the spot"
+    }
+  ],
+  "not_confused_with": [
+    {
+      "name": "Hot4Shirts",
+      "domain": "hot4shirts.com",
+      "terms": ["custom printing", "screen printing", "custom shirts", "Hot4Shirts", "textile recycling"]
+    }
+  ],
+  "competitors": {
+    "WyCo Vintage": {
+      "domain": "wycovintage.com",
+      "aliases": ["WyCo"]
+    },
+    "Defunkd": {
+      "domain": "defunkd.com",
+      "aliases": ["Defunkd Consignment"]
+    },
+    "We Buy Your Old Tees": {
+      "domain": "webuyyouroldtees.com",
+      "aliases": []
+    },
+    "One Goods Co.": {
+      "domain": "onegoodsvintage.com",
+      "aliases": ["One Goods", "One Goods Vintage"]
+    },
+    "eBay": {
+      "domain": "ebay.com",
+      "aliases": []
+    },
+    "Depop": {
+      "domain": "depop.com",
+      "aliases": []
+    },
+    "Grailed": {
+      "domain": "grailed.com",
+      "aliases": []
+    },
+    "Poshmark": {
+      "domain": "poshmark.com",
+      "aliases": []
+    },
+    "Whatnot": {
+      "domain": "whatnot.com",
+      "aliases": []
+    },
+    "Rare VNTG": {
+      "domain": "rarevntg.com",
+      "aliases": []
+    },
+    "California Vintage Buyers": {
+      "domain": "californiavintagebuyers.com",
+      "aliases": ["CVB"]
+    },
+    "Harley Collectibles": {
+      "domain": "harley-collectibles.com",
+      "aliases": ["Harley-Collectibles.com"]
+    },
+    "Bargain Hunter Ninja": {
+      "domain": "bargainhunterninja.com",
+      "aliases": []
+    }
+  }
+}

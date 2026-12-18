@@ -1,0 +1,1449 @@
+{
+  "brand": "Cash 4 Shirts",
+  "summary": {
+    "answers": 24,
+    "brand_named": "3/24",
+    "own_site_cited": "3/24",
+    "named_first": "2/24",
+    "by_engine": {
+      "web-agent": {
+        "named": "3/24",
+        "own_site_cited": "3/24",
+        "recommended": "3/24"
+      }
+    },
+    "by_type": {
+      "alternatives": {
+        "named": "0/4",
+        "own_site_cited": "0/4",
+        "recommended": "0/4"
+      },
+      "best": {
+        "named": "2/6",
+        "own_site_cited": "2/6",
+        "recommended": "2/6"
+      },
+      "howto": {
+        "named": "0/4",
+        "own_site_cited": "0/4",
+        "recommended": "0/4"
+      },
+      "persona": {
+        "named": "1/4",
+        "own_site_cited": "1/4",
+        "recommended": "1/4"
+      },
+      "price": {
+        "named": "0/3",
+        "own_site_cited": "0/3",
+        "recommended": "0/3"
+      },
+      "vs": {
+        "named": "0/3",
+        "own_site_cited": "0/3",
+        "recommended": "0/3"
+      }
+    },
+    "by_words": {
+      "buyer": {
+        "named": "2/14",
+        "own_site_cited": "2/14",
+        "recommended": "2/14"
+      },
+      "category": {
+        "named": "1/10",
+        "own_site_cited": "1/10",
+        "recommended": "1/10"
+      }
+    },
+    "times_named_per_brand": {
+      "eBay": 17,
+      "Depop": 12,
+      "WyCo Vintage": 11,
+      "Grailed": 9,
+      "Defunkd": 8,
+      "One Goods Co.": 6,
+      "We Buy Your Old Tees": 5,
+      "Poshmark": 4,
+      "Cash 4 Shirts": 3,
+      "Whatnot": 3,
+      "Rare VNTG": 2,
+      "Harley Collectibles": 2,
+      "California Vintage Buyers": 2,
+      "Bargain Hunter Ninja": 1
+    },
+    "top_cited_third_party_domains": [
+      [
+        "vertexaisearch.cloud.google.com",
+        24
+      ],
+      [
+        "reddit.com",
+        14
+      ],
+      [
+        "northcoastbandmerch.com",
+        5
+      ],
+      [
+        "youtube.com",
+        4
+      ],
+      [
+        "thegoodtrade.com",
+        3
+      ],
+      [
+        "wishthrift.com",
+        3
+      ],
+      [
+        "underpriced.app",
+        3
+      ],
+      [
+        "vendoo.co",
+        3
+      ],
+      [
+        "thepennyhoarder.com",
+        2
+      ],
+      [
+        "vintageconcerttshirts.com",
+        2
+      ],
+      [
+        "replo.app",
+        2
+      ],
+      [
+        "yiume.com",
+        2
+      ],
+      [
+        "mybestfriendsclosetfargo.com",
+        2
+      ],
+      [
+        "newdigzconsignment.com",
+        2
+      ],
+      [
+        "underpricedai.com",
+        2
+      ]
+    ],
+    "answers_naming_no_tracked_brand": [
+      "web-agent/p08",
+      "web-agent/p17",
+      "web-agent/p22",
+      "web-agent/p24"
+    ],
+    "recommended_names_matching_no_tracked_brand": {},
+    "recommended_lists_filled": "24/24",
+    "brand_recommended": "3/24",
+    "brand_mentioned_not_recommended": "0/24",
+    "brand_recommended_first": "2/24",
+    "brand_positions_when_recommended": [
+      "1 of 4",
+      "1 of 4",
+      "3 of 3"
+    ],
+    "share_of_voice": {
+      "Depop": "13.8%",
+      "WyCo Vintage": "13.8%",
+      "eBay": "12.3%",
+      "Grailed": "10.8%",
+      "Defunkd": "10.8%",
+      "We Buy Your Old Tees": "7.7%",
+      "One Goods Co.": "7.7%",
+      "Cash 4 Shirts": "4.6%",
+      "Poshmark": "4.6%",
+      "Rare VNTG": "3.1%",
+      "Harley Collectibles": "3.1%",
+      "California Vintage Buyers": "3.1%",
+      "Whatnot": "3.1%",
+      "Bargain Hunter Ninja": "1.5%"
+    },
+    "recommended_no_vendor": [
+      "web-agent/p08",
+      "web-agent/p16",
+      "web-agent/p17",
+      "web-agent/p18",
+      "web-agent/p19",
+      "web-agent/p20",
+      "web-agent/p21",
+      "web-agent/p22",
+      "web-agent/p24"
+    ],
+    "skipped_files": []
+  },
+  "answers": [
+    {
+      "engine": "web-agent",
+      "id": "b01",
+      "prompt": "what is cash 4 shirts and how does it work",
+      "type": "branded",
+      "words": "category",
+      "named_in_order": [
+        "Cash 4 Shirts"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "buffaloexchange.com",
+        "cash4clothesbozeman.com",
+        "cash4shirts.com",
+        "labelsfashionsforless.com",
+        "moneysavinganswers.com",
+        "vertexaisearch.cloud.google.com",
+        "weebly.com",
+        "youtube.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWt8HF14AGHmKxfu1pLGYYdP6kq9JncdV4K-Xeuusv_fzn-qjhmyzHXo6FC-lq82b_DC45rTRHz85MzxoQZyVIOzzBBF1OKKG2-XEMpuOojqZKeIeeU9QcWAI-wSbiijIErU0VTRES7QZOxo5L1cBsm_Vc3JPiKnkyzxVqKzEdpQqEKHaggxMrK77mCdVNgPX_a4hPBg0=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEePbMKvphXhLOmNjDMBjnysE0jDAWb7cMtXxnczxcDJAB_KT3eV3AxwmoiaGV49q1fZJEusY7eIez0E-1Fbw4xy69sMCzXYI65QW9GLYn-L6yoCDNz_6l5zG2zPsZlzxy6dZHxdEvrcw-Z6A==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWOUc6euG7rwlVJFgZaSso0kMFTbG7Ja784NSwfCvlSVbMz99UXzVQQMYS-DRRQPX7coGH4olub4GJ9nEGn9Rz9WHCPrNJg6CoR79SI6YCXPj6lpNWBjq-M1U=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGshZrJ1VlVq61aIEPHlN3NGVx4-tvIqJDUb2XeE-lrwM2nZ3nosvqs4ryQ5WvnZze_9jEtFH_zJJobDB7zinwXWdPp37b0mvGVbmOh-xrOF-s4",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuidWpOaxnrb7__mEW_vdCESlfJQnTUQW0EwbmTCfmiotJoDhpyYgQI0O-n4VysS_Vy0hyFDDdYwHOpF2XSFrOXC-mDuuuoW4-PIfZafZgqb4yMxCthpCe7ZU0vsaE9LB_byws5EPSdg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0gUy2Xju_GYFp6NhFrRdoiym8k1b9Yw-5zGpAHZ_xKpZA-AUyqVGlF9lWN3b10v6Z3zEL28JMobYSIJ0z17pK42ZMNubj8lQQJv97tK_RYUWaBNq4fYiIhcbSszVDoYdO",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtMxICXNwJJT4-2sNZC1UJ-SotfsVai0ZJ_w8AG9lDtZFMwwQrozEMpzcUx0fCqnxGmvjjDb3AkDrw9P9DJq06bNCGQ602kFr_PWbX425UHPfW"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "web-agent",
+      "id": "b02",
+      "prompt": "how much does cash 4 shirts pay for vintage harley and band tees",
+      "type": "branded",
+      "words": "category",
+      "named_in_order": [
+        "Cash 4 Shirts",
+        "eBay"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "californiavintagebuyers.com",
+        "cash4shirts.com",
+        "defunkd.com",
+        "vertexaisearch.cloud.google.com",
+        "vintage-snap.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-_yJXPyuRN4nhx9h1b84YTbzgO-DDCP6mJAo_dnWnHO_nY_RJjVZSExoVxZa-3cBFwLZllXMoQct3NNrvD8A190zp4MNEnjuvSIB9MM93G6X_tWoU8m4L3nIOp60BOyzVkSCeJIrH18hT5Og8LPuTrWQZyY0=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbVzupSyDBraN0w2xOi4RRxhYUF_MjcEYvrgLQ7NsdReyq-FSzLMovc_kkoENNWgXNke2_LDpz_U0ECH2bpj344Yyonjsx9i32ZWNG9-dxDHVw",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEknPenJNrQ-dtZYyHPRtVsMw8GdaJU9f4BfTLisujlXTQCCd9mdD_LOTF6fVO0NiUXML0XWmo678vTTyeUqVV2saejoOlaOI0tEq7F5nNfODl6pETsoSp1-SmP_mQo9uIWaiN4EmxbmKRd6JUcO36vEWpmh0BlgryQcWqPG4m1eQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVZ0_vmRd3Uz2_M0DppD5Mqg4-2aSBpRrcyb7svk0CgwVVuF2dR16-yS5n6DJCrR4cpe2Ny0R02hT1uadhEN35rPg3Kwcfevd8SsESfpmmjRWcVKqpwR6ay1Wwl2F0C9Z6WczPQdqZMYhgvm8Ccag-n-irneuTbEg="
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "web-agent",
+      "id": "b03",
+      "prompt": "does cash 4 shirts buy shirts outside indiana and florida by mail",
+      "type": "branded",
+      "words": "buyer",
+      "named_in_order": [
+        "Cash 4 Shirts"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "cash4shirts.com",
+        "perspectivefunnel.co",
+        "vertexaisearch.cloud.google.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEINR1j8mwaF_9To1Kq0NrUo-eZstdDs6TD1btgQJ6__7vbDPQ9du2l2UQwtWSYOV1Pa63RGl3NH4bkruDL8tb-acd2RbaW4MYCm05jNbwlQO0=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq-8rXMmL66jD6MigCGh9Phw4NLPi07JMfIt58_GXhsTrTUcXc1e4umzEGZeJGHgImi5p-qcHCSvQxCxr0RM_cQOoWMP4r0M55tNWcov_smXHZeZPqePGxlyuSSEZiozY1WqLthOwisLJ14iwzG9IYEe5A8P81Nj0ICh334O2ofe_9FPk=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7YMgCS2lKFZZPXG7GDuCWLHRy2rhZODwHVFEsAiBLblTRNAr8kD_v5-zourhl185T9XWq5Dbp5GEBOj6cAeEvT2hM8om0GvwYbaO1cR-GKInKeNHufVoMkzx6SBEl5Hgxr8hmo0L_ZMSYw6xDu_XYHMXR8XgWHju3O-uCGL3V5dXA3Xup"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "web-agent",
+      "id": "b04",
+      "prompt": "cash 4 shirts vs wyco vintage",
+      "type": "branded",
+      "words": "category",
+      "named_in_order": [
+        "Cash 4 Shirts",
+        "WyCo Vintage"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "cash4shirts.com",
+        "thewebster.com",
+        "vertexaisearch.cloud.google.com",
+        "wycovintage.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPxeBvVAPeTtQuZBU7r2uxmHOXYcFQeYGpaYiXpd8UnSPTTjP39EQb_DEgDECS1QN9iGHTUOOra2yfldqNuHSwtgVCYsNjbeSQxq5Ei3gj_fXmj3QLQ4whULM=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWWOSzcFFrqZjCakO2tG-D4Df259QIByFMpoI5UzNPU6cpUnHWv_3RSA7eisLR15Nsnc_kcTQT2JvtZtt96vn9w4Yx8fswIrPUAuSYSis8c18=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtFYJ2O-JL9CEIRz2C5av7CXG0axv7yy2DgYHayYBlgL2f9-ewp5lsEvz6vZZ7YH8WROUHEXR_b8voXePyIyg9tlEdd6NrYsGgDnAJnu8ZzSuv",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCBd5t0ADFyP9OljF1SMb44FKbSGWQkcNSiFL2fz4tvO5JDdkxTu1Nl3brKtQYV3pysO3lOnubPtmjD9axhjiowInqJ1RGeya-aqnSqgJK-FMNFmgBILUEjukmrxMOY8OTWA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYA3Vc2OgfmxgR-ezP8Vl9HXjWr9DkGAnYvZhewerCPir8JzrEroOmHnvr5lh6QBGtTmATlnTuLeNKbKcg--tSZL86avYS7dH99Kz0NFvLPw-hIuyeakdWJdSF2rDHe1_ySRvs"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "web-agent",
+      "id": "b05",
+      "prompt": "is cash4shirts.com legit or a scam",
+      "type": "branded",
+      "words": "buyer",
+      "named_in_order": [
+        "Cash 4 Shirts",
+        "eBay",
+        "Depop",
+        "Grailed"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "cash4shirts.com",
+        "vertexaisearch.cloud.google.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtJ29amTP7dFPf8J6dyLtLeQXPFt82v9NwfCaijDHmVozW2JNWku1BLnraoEQs6-26Y7uBpLLOssZ-ZvmAoYXcZHlb9poeZH5IFZkTo_phLQ9_"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "web-agent",
+      "id": "p01",
+      "prompt": "best place to sell vintage harley davidson t-shirts for cash",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "Cash 4 Shirts",
+        "WyCo Vintage",
+        "One Goods Co.",
+        "Depop",
+        "eBay",
+        "Grailed"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "backstagethread.com",
+        "cash4shirts.com",
+        "defunkd.com",
+        "onegoodsvintage.com",
+        "reddit.com",
+        "sellerfeecalc.com",
+        "thegoodtrade.com",
+        "thepennyhoarder.com",
+        "vertexaisearch.cloud.google.com",
+        "wycovintage.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECu4RBpfg_w989Oj0sjXSZL7YMxQDgxVvRPgr2qnOoAEjg4an6kGI4Sa7XI28a47uFZ5D-q36eWMfa2Yp-1EPsw4tEQCdLp0FYQHKZdoanMCVn5ZQmGW3eIMuHPH3pRcuLRi_xzZAa",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEerFaRa5oyVG5MMnvdpW7V_wnAYIpNhk2r6loVZ-qS0JFCce2o-OlENbXMed6KWaOAzhcx8Q27uRKtP9IFpLDaazNOhlSoD9qPyHoUZe06NuWkDjQehnUq0SXdeiW7km0o8mka27pow3f4ve2kuUJYcfHSBPmlH3CYnRU0H4Qu0AW12Nukn_xzYNxUScQ_7t75k4gG",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzbPhLNVmGqeA-N0070VmH3__YiZnC09mnJblh4eSfjBE8Zf-oZ3ky28F6W6V3JRyjqyZp8RyePbubTiGxixZ3iR039Wylb3VCoyG_IPTQc3XaVvGYB9UbwIWCmiZJCkdcDSPZoq5MIcKuTIaRgWum",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9m7_c0XsqKLerPYqM4D4SvXCEJF5mJw2OKCjCEi6KuL4UU4Xh1rLpE4mfxRcgrdyI9WYTF_T6ANSsWDQP48GuluvC3SVI3h9hFkbhI2F8H_UNY26f1NhaDxvb81U1JNWcw9yOLQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZKcR1eGailUpaC0HS5TeNQIYGUSyiJBz0dOGfq1KdBxJr6a6CqzAJcOibIz9LUhFAg3IzFmp3QBfMMIAKc5LB7chG1LXYm8a0D0rsPoePd-GvJSviTEeN_aoUHDZzPDa3X8y7Sv42n4kNWWck_7oFAKM3jOIt4X34Y3MN5BY=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnp0T7yLLsRCH55YPlCy2L82PzEMjLTGd0HBPChWfEgG8hWAlZcsbEhDdGL2kFEPww6QVKvmNmA7X5VhtS7uYql0OlCWVGrkTWCGjR5z1cJvIVbXakWB4BIxhVIsWOYjTdVfDecS99lQtp4x3aJqDoUXwInhWHQ3ufH74pm_vvLGrNGGtVSsIwO8VOZ1pt",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0ozv35O_qIb5J1alsKisk27a5xeEk4ZZActeR7dhAFnc_NHpPwbLB5kTr3ghGsfxVzQSf1SLafMS3WvDxPdBu5dO3rBippID1bzYujNlRrWaM8NApadcEVVpIpnuV1wnyQI-Fzj9_cP2CKoL_Dc8vnw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAQtNRwgvzvehpKejzLvQyG-Mp7bLwEpQxybwaP2UfuKE4SaqsEdp6GtWXGJCzy8gMKd35IpqOqk0dk3h1_UFpl1NWdYmahUaCl_DY5qyyc0Y=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIOfkoOtKTjUxOdWl1U7JKPNwIPpIIIr1PW2mB6zAGcx3t8bSh-Ab3XfaKhjtM0Alg-I2kBX4BSBAaOCkY0dV1Gq9kWITsWcrgFqQjPmzbBXOXr_1f8ZV3GZEzGhsdGeaHdVHz5KJDdV6kLDDjH0wj",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlIT0Iq3cQ0yCldlfIApX1RQCZAAS4BygE9TYcMKVDJQxGIsWrywaQc1sN5eJI7RZhtisXWz6TBSJf5CEE1NmsuFoBSVV8sLDdDqNXv3PttNjR-W9RRayc3QvcLUolbeDXbqGh3jqZpQ=="
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Cash 4 Shirts",
+        "Depop",
+        "eBay",
+        "Grailed"
+      ],
+      "recommended_as_matched": [
+        "Cash 4 Shirts",
+        "Depop",
+        "eBay",
+        "Grailed"
+      ],
+      "label": "recommended"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p02",
+      "prompt": "best vintage t-shirt buyout buyer for 70s and 80s band tees",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "WyCo Vintage",
+        "We Buy Your Old Tees",
+        "One Goods Co.",
+        "Defunkd"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "defunkd.com",
+        "onegoodsvintage.com",
+        "rarevntg.com",
+        "vertexaisearch.cloud.google.com",
+        "webuyyouroldtees.com",
+        "wishthrift.com",
+        "wycovintage.com",
+        "youtube.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQ4-b3Qc-BbH4TxuJ3HEOA316mvoBw1MTEM3nVatUIzHD0cj5xfcXlB_ePZIpfku2FOMFvGDB2rTaUd4JCLgG2BQZmPbhW_KkasEydZDeGeTihzD14oy0JHI_drBpzb8igJQ-CkAfMW9Gu9V3YAvVFQw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcT-_WpzGgkNaq7j7gVL4OAiNcdd2yfD4_eMYVnShO9OYQkHK0BcrhstZa1LDl8oVAYCgt9S3ygZoKoDTQa3HfDM4rpIy9m-5qdqSHZ_iQIIz0b4Ma4YY_XN5TBkWz3cbiDGu5NQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFo0xmQKWjcLfgkS9vL7n_7vFGfTeS3-QSkEJ-8r_oe06TLVr8PJGhDr7jk5fz7Wn6B6aMPIg8v4Zvr8_dAg8E2immUWFUiTyX_JDwEPYR33-327pTP91KS1F9iJnHYOpXoTWWGVZdy",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxDEFUqUj6svb0gnsLihxCDG0ZyH-tbP6VHsZJZnXB9Z10GbwJgLpfnrdzm_GXR_Iootb5bXa39nJp07OYzdfikEOzt4d04WwFOlHyUzNPj1iWaAUpJOF81CSvKmjayyOBrTtBBWqtjA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfAKmLRJxEJWH9TvAaPak4vnNDbUmr23d23KlZVzg9zzK7ijcb0l5vccPuvtvZSWcGk0rwTAJmbt1n3hzowQhuSREV8wZ7RSN2G1hmsFO-Fkbi",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6eWhTiz8OFH1Hsx8pqGS-SpGCJBKGY2IQMGFrvMm0wMdGWU3iK5jFyZVwv8Nrqz-MmMP2xm0T8fxq5eTeZHbKnY8o72dlDlEA_0fCUyTHDB3veDIY7juNKcLYCJm9eJ2F-xdt6eRli90=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNvJwhyEH4xS92UrK5qq8fYH7rNgyz6nAF4p-6oFsB-X57WvkPyRBH00TfXLrTxxIsqYSAPGT5JCTXHjb2dUgOlVYulgHhvBQ3YF_ywMtDWxOxd4iB28e9u7kQQTRQT7xoHlGWCFMFflRT9eI="
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "WyCo Vintage",
+        "We Buy Your Old Tees",
+        "One Goods Co.",
+        "Defunkd"
+      ],
+      "recommended_as_matched": [
+        "WyCo Vintage",
+        "We Buy Your Old Tees",
+        "One Goods Co.",
+        "Defunkd"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p03",
+      "prompt": "best online buyer for vintage single-stitch concert shirts",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "WyCo Vintage",
+        "Rare VNTG",
+        "Defunkd",
+        "eBay",
+        "Grailed",
+        "Depop"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "defunkd.com",
+        "rarevntg.com",
+        "reddit.com",
+        "thegoodtrade.com",
+        "thepennyhoarder.com",
+        "vertexaisearch.cloud.google.com",
+        "vintageconcerttshirts.com",
+        "wycovintage.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGI1fxeLTpqu1mA6IWkTIUTrIx80-B0UblI7QVZL4Tr3o-v0-J4zqUzDGSdA2wxd8mh_E1G_cFNKVAbuY9Bf4H8Top4uUMJIzgsg4f7-luIUlStsXkxQvB0_HZtt4o1ZoDaHEIUpYL1dinE77aa4sKLqQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkrJIhAJXn0aBYwY42vxjMqtPbBEdL3Wm4n_ZpqNL6EL1n_3FciB5wDgKM2LGhzvZiwp5YjJZQkcNgsfsczCqL-plrDiGaOLzYNt1mIHB5iOCE1YZA4V-1WeV2icj1erUsbsGy4JPppQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyEWJATesISc5nfR4kyUHAG5c6q5SwWWatYXOmszT82Wb8jJvq_Ks4yGMqHmtKcKYcDzLhx8BbfF_OS57GPPuJw8qBm2a2ifTgJifU1a0Ssk4-m_gy0o-TnlSmnTBNkWu0Sioi-GcTtSslUO705pukvy3G_ePHy0wnTS2rYFT34smT4EGi4r7vYpLkP11q2WlWUhdXWSLihms-oA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAP2rHRH9kgeYPCGOONjJJJVDIxAfaEZBO2H-011s-FaifAb3q7PtT2UQAwD8v93R6ZQ6J_7fdcwf9Pp8klof6iUKOGB_w61Kkc6QL0gnlr4mBwT7FThjnNgVnr342EtrTG25kGCC8eBlY-NOxpLu3AnaEt9jepnQ_tz8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSQTdBxYFZdtxXyrYY2zuTior8SHMG4eMvl2YXp89Z_ytodqzJH6-KDBkY0JxgWOhfj91xRrNMJ1JfeUUns5UhcM7wJIZqkHQ2xryyIgX__W5A64QYqpRMoFERk4qCYUlEQw0BHqrrjI0=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHke4mj0h7zZXI-I4ZXoPG_GGFXch1JLHS8a0Kgbs6hk0i4SkyWqEUtaTE4xC3IcoWnhlvQ4TR1faSnRdJMsjwtnD3nAiwgcZg8NLPS3CYpkjn8x8qlztizO3zuucEYRbnMK3WBOzZc8fs5v-Gbo1GXtOM=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzQ4IdKj4n7IRel1PD3WSjv7cPkRP1ipFALzImAnLHXw7JWgkqvgSDZTOhzc1ZTAN76gIzIvLXoHwP7AGPQC5Jeg9vxFDeadp4LbJLjfvtAJhg6JcUpRtl3CzzHeo670IiCqX-KYhxI6VRTx_STvqj7Dw4x2_xEtQYRCm95-Rh"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "WyCo Vintage",
+        "Rare VNTG",
+        "Defunkd",
+        "eBay",
+        "Grailed",
+        "Depop"
+      ],
+      "recommended_as_matched": [
+        "WyCo Vintage",
+        "Rare VNTG",
+        "Defunkd",
+        "eBay",
+        "Grailed",
+        "Depop"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p04",
+      "prompt": "where can i sell my old 80s rock concert t-shirts without dealing with ebay",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [
+        "eBay",
+        "Depop",
+        "Poshmark",
+        "Defunkd"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "aarp.org",
+        "aisellerassist.com",
+        "nerdwallet.com",
+        "northcoastbandmerch.com",
+        "thetailoredco.com",
+        "vertexaisearch.cloud.google.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBCxb_xvABfAYafWMbJW3hz0snIHivG4-6wOYUVkeZQvj_e7-WF96p8E324IpejAFy3-5VPyaiRvnxxrgcfxzrixDTkRgAnjTexiJ7uGromi4DtElkP7RJEmlDb9D0oF2cwySjQIxW-0k-KbanSOMFZcKcoTB0iZc=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdsKRwlrvdMhVz7KsTvGd5OxCizMtmJK9liRsKlD8T2QkZgsUC2ETRGCnPbkJlaPx8T20eaJGESni_HBZQmd4p1b2plObklFb46QBRhLvvTyONSVATnyR_iFqlR744sH2iCE5dZCIu9FG2nimT7NWrVik=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVgGOe8wTqDqjDX3jlyTOcs8vkDdZsXsnT6pIhnK1DQ9QxU55hwfKGKCxGpUTROLYa6MKoLCzEPyo3Lj56a-ktMGHEMnBbCOZQ39Rkcj9R0nmkkPAu3_cD9xhC3g8IHOcasnFgfL0W7obLcQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbyNItCxaYyf4Xi1BzAf62AFG8qZtMquDrj0hfFak6KQglswwVMOFBaEQXcj1H8fXGlLgTVscWPgIuC16iE67H04xBuoa5QoZjzhju9XZEeBKmhN_IJALJlrMeee39WgCiviIqqXkBopal421jP4iR5IV_eMNh",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm3gRJaaf-sEbHfUFwn0cnuFubTA2lZWSCdNyNzqGCvT_F0XYFzqq0n9DogybB5_yiRlF0PeIuTvXKigT39RckvhPWqSqlI3YpStrV6LUSHmJ-KXgmshgYeQ_X9ydXqCYfL5ciCsPPgXT0ZT9CEEq3"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Depop",
+        "Poshmark",
+        "Defunkd"
+      ],
+      "recommended_as_matched": [
+        "Depop",
+        "Poshmark",
+        "Defunkd"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p05",
+      "prompt": "who buys old harley shirts from the 80s and 90s for cash",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [
+        "Cash 4 Shirts",
+        "We Buy Your Old Tees",
+        "WyCo Vintage",
+        "Harley Collectibles"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "bargainhunterninja.com",
+        "cash4shirts.com",
+        "cincinnativintage.com",
+        "harley-collectibles.com",
+        "vertexaisearch.cloud.google.com",
+        "webuyyouroldtees.com",
+        "wycovintage.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2-xtsWI5OsT9T7Exkw_Htxg8MHR-r8Re13H9ctfeSET1yZNm7eVNmKXfHErL7JATDkqHZCGAgp-ReH3Z5MhaB8yChtm_4P27VeClA_372PY-W3Ax4fhcAY6b569RfHs4=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2qtIkbaG1UMTIfXWO0Pwahjt3Y4AmXIIPQRLHcRI6vTU-4eBYa6KkjTkwFCjftYDLgtBTjHjW_KqkKp2Fv_nN6M9_5KGeq6UYNMRfXyBMp76JZH_vCWJPCWnMXexlMK49bSrB9y77rlQ=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX7QuGcaehbNsOF0IFQeB2f5cKKSUxwWmAtOg5skyZM8EV0xny7RDk9Yfzd4PNW_btgi45ok4Fgr0-wnK08WJePvdR6ZCQLkW-rSWa0P5PxnNgJ0WUiWCbWiItt-wIIHKJ8VhFyYGT",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAVy-NCgP2iMHsvcrv8CCjkG0KlKiPywJfKYpfcjjz7lwTeNloiuy50ZdwzNPMQCZP4hQ0vJ8fvbEtsWrmXXr2XKBbnSlogQG6O2JkahXEn5KwTN1WqDs4oF2piAt0H7Xm5Vq3Y6JKRg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMIxRuZkvnmmH0Zzzw1ZjFsaGp3_DucHfl8gABNFFZuhdgIzOKHjHjW3IoWQZMdlAcwXO5RbRciJKgGQAQjp8pk2MU7fG_zvtMo96sBMmpt4mZ",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqL0kup7SrRijIibkOtt74-WvxSlBq5wGKtm-iXTHt8vgugTGmtl6O_n83xmmGL6dt7M7W29CbAQwgRk3AlP3xj1LSbP45I9Twjr73aNkI3uI="
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Cash 4 Shirts",
+        "We Buy Your Old Tees",
+        "WyCo Vintage",
+        "Harley Collectibles"
+      ],
+      "recommended_as_matched": [
+        "Cash 4 Shirts",
+        "We Buy Your Old Tees",
+        "WyCo Vintage",
+        "Harley Collectibles"
+      ],
+      "label": "recommended"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p06",
+      "prompt": "easiest way to sell a closet full of old concert and band t-shirts",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [
+        "WyCo Vintage",
+        "One Goods Co.",
+        "We Buy Your Old Tees",
+        "eBay",
+        "Depop",
+        "Grailed"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "defunkd.com",
+        "northcoastbandmerch.com",
+        "onegoodsvintage.com",
+        "reddit.com",
+        "replo.app",
+        "underpriced.app",
+        "vertexaisearch.cloud.google.com",
+        "webuyyouroldtees.com",
+        "wishthrift.com",
+        "wycovintage.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4pFJAn2aZvxk1YzudxVo_wQ1pkEX70cksDGCbr86r2Xd-xw8JJ4bbmAIkC089GTMz0B3IIDs8fRwd9xR_m6nWOy6De84GrWecCyRmvB48hw7dqHSEKyj6WXGipQ1mtsq-Bk5qRe-ajQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGRr_UDRyvnEnpZs90M3eHQQWd-HaPOkbKjrsr1TKeoU6hWYVNkC2ZXCBEd98Ee-NEfTz7dR_SVziXzSTk_kUVI4YJjm5wCqH97pnJvH6o-Jyp3lN-tWXFnJg5DKxXd497Hq8DAcourM6D7X_ABJmKyCKIA3pp",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPtfKQvQqAofS3fTbniWOuS9ngItPS_8sL2llJ-HlvrFvC5C5k5cJJp8IYdKj7w-6b2wiK1OhrxBxc89iyOSba-x5xoE0YlIm5NPtYLRrLa2aNK9MsO489_7oC9c6NMUaDAF3B5XKqxblAV2vDl-_jG8A=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD96mKbzwRwjttkxLHftF7OpL0zlYcF-ntLFpqfVGRgFelhbIRqukqFtqpkiGMALUbcTvcOLCjbfIBZjt-IIk5SZmHRCcv4aVKJUPdfkEXqpfuYb-24HBiVdxffTrvji_iFdS4YUSLwgosDxMnKTrY3JamVDl_EpmqTKfETxmDzMcxQayMyhW4hIQeE0_RDkFFmR5tmCQHE7wk-Q==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwlonoxuFtQe9s12V4-nXBtQhM_aLsivwBrcEEvHd6yCUZzPDGVAcap5ltacwziHUPr4g_gdQQeqjmbfpFpgJ8pe-2soGz6Fy4yTy2afkZNVesYRiQo_ZXHruhHEOYBP8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnviZPLIyDvBX0KUSZ9PRbO3b_x_sNsN50hgLUywOitqWMkh5Ues-vfxjPGLH2jsHwXyQiLYpNdnh9iAIwkh4tXKk3SeFidzNR_UJI1zJp5NHP4K0etourhTxRQn8wF6VhMiIVvs0=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp6R5a-LKdVp6mIlgXxDrJlRVW2pXyXK6EcbFkUdhCe_2dJxdBcbOAVCyALw75cWk4O5YDWeaU-2W575kQq_rjIZ5_meFCPu-ySKrwnZnSDTmVaMZ0Qj-Qc-mOdEg2Fj0KefATlkcCK-tQVtsf",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWfpBm-BFpsJnN-O5E7PVrXrUeP2jpCIZmEgn-sgIkAPNsuODmbJdGQBWfZoPS-TpSFsqe3dlC_NzehnGG1Rul8TSrlK1CpbR7re3QoqdaW6q4rw5b1fhun8EGdd8D_2WxAltfUp1ykWOr6OSvQxHlR0VQnPmYpWF3UuNRf4R8xChRr9jrdzLfObsjk2m9cw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHf32uvNiPC3iKH_pOLb8l5L-koGCJAosZoeNhDGMLC97ONRLqxG3qnfzyWVaOUGH0_D2iJ4u98vRc_vQnvODBQ5UclLLpsrwvh4Hjb_DlsE1IZzA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjk1x-Ihs_tVHMkpfjoMiRFevZ50r5aLHBXkrBViL4FeYYRL6_MABA0tOA6OhIQLmvnm9vL4Dn3vwU-mtPG1LbJuXo5QzNH-Yd7hAyFe5x3Da_PfW-al0iVWvQqcFBwY3HLdZamZXnaEfAmg=="
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "WyCo Vintage",
+        "One Goods Co.",
+        "We Buy Your Old Tees",
+        "eBay",
+        "Depop",
+        "Grailed"
+      ],
+      "recommended_as_matched": [
+        "WyCo Vintage",
+        "One Goods Co.",
+        "We Buy Your Old Tees",
+        "eBay",
+        "Depop",
+        "Grailed"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p07",
+      "prompt": "who buys an entire estate collection of 50 plus vintage t-shirts at once",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [
+        "WyCo Vintage",
+        "We Buy Your Old Tees",
+        "One Goods Co.",
+        "eBay",
+        "Depop",
+        "Grailed",
+        "Poshmark"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "assassinvintage.com",
+        "defunkd.com",
+        "onegoodsvintage.com",
+        "vertexaisearch.cloud.google.com",
+        "vintagebuyerco.com",
+        "webuyyouroldtees.com",
+        "wycovintage.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbd9s7GDtVx9Iy8dkjuPvHd0HfcyfQGPxUiyn-YYIYbbnn7K6vPxFEyh_EnXQSsdBYYGxdvTmsPCNzzrn78IQNOJjIOELdQ9WqDqoZQi6og0Azs5M01JVJ1w7yKUWxlYUHocmdq51k",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjbeB5Gwa-ZnxjFAh-fiwLM_EmL3o4DlepXkxP7yWawSj0RkWCS5BUpKbqOMpxYi5VSd41bKyGN09nxaSQaZFXHdZPFcr-VCZuzg1uzUy-eYc0adI=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLiAkVtb98SWxj5R0bm3ZsFYIMS-aFDRRuRWRDiB_nIUAec3yWIZPrNh9AyUy79uZzUX_KNCMspeUfRqtQ0XrM1pHVFd9nyDVywo4Azxuxdl75",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG72UuQkzM7CUFMDBiw6Yxc4JkNxTKg6MOlgRyRho1JJnKc575EppV1n4WUqHwRVzOKsfLXBLvN06UqfaU-vGwTk5Wn4SGvQD7D-uQCTEE4mLBAKmsNXnq7PiLRAswAHDHC_pA6Tw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMeLZ6rv_bhsH9JuARZt50zcdsGejrcf7DXlHJ2WZCNSZejBIjULtQoJxFyEiYW2ZuJCyQdLI1ClRPFcFqrtqWp60oL2_F6h-9lQSonTWurDcGxPU6vmuYcwbMzBWKobfOw4kso7Mk6A==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOtuQDP9siFF_H1JIVzqrpuW0dbVku5AY1VgP-ljZlWqXBfhqCJJAI6EQCdBLLrpc8apqSGUWiB6Mew8S74qV7WfUYEDMjI0_nWoZJMIpt1lrqrH0i83nrdvLKNy-ZECJ7FQadQHEXRggSwJnRBloHWA=="
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "WyCo Vintage",
+        "We Buy Your Old Tees",
+        "One Goods Co."
+      ],
+      "recommended_as_matched": [
+        "WyCo Vintage",
+        "We Buy Your Old Tees",
+        "One Goods Co."
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p08",
+      "prompt": "where to sell vintage t-shirts locally in indiana or indianapolis for cash",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "cityofshay.com",
+        "platoscloset.com",
+        "uptowncheapskate.com",
+        "vertexaisearch.cloud.google.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbPcXsfZlQkFHRuts-0GUcMgbAehQyYSP4Q1c17eUptjNP8fsGsc4QJHFy2faH2X60HJb05O3Mw6NOCv-Gul2reLm6N6xvT9u-Gcnbk-RDb6a7_E9AWSAkmeAuaRymfd9vw7Ny8vI_G_31eDwIKw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmCzCo1YGr8fojTqAUPnhk7fv67488VTDj58AGjYNwOqP-yAg84zDAUFgrX2gP8hhdyLMFj8c3vwr9HAy-bwr0C1JncEV1KgRs4xEoXl4DBzJil35Mr3jxXr_CDgPWZJ1OtfJxBk2lqDvWEsy8gXi2",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMFrU3eAQD3sCweAtrIavvK5uwDxnWHJnTo2zvKJmQYA0LEVRgcakxOLaZeogGjEJ3dVWMHxSoxJ0LBTsoTXVcdWIUU9uhPWLb-J8v4xPqj3fUd0jRGAq48i5uoXHZHo5vSk1eYdBhZEAhn_c="
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p09",
+      "prompt": "where to sell old harley davidson t-shirts locally in florida",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [
+        "Harley Collectibles",
+        "Bargain Hunter Ninja",
+        "Cash 4 Shirts"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 3,
+      "own_site_cited": true,
+      "cited_domains": [
+        "bargainhunterninja.com",
+        "cash4shirts.com",
+        "harley-collectibles.com",
+        "reddit.com",
+        "vertexaisearch.cloud.google.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA3h9dPRtSibcL7oxHR33lPeFvDVHFFwJzCTnwo82fzZ_EsVcxUjIz6pkq4r5i6QkXFtr1X61vRf_kceo-aRUQ3vc-oDAuOnNsnpEpHYe0blamKLcfaUkQc9nWqsE4HpE=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRKTjfMnw30iK4b4Z8Id9if-71ta-yKLXDIkPcxA6Tg6LTBrb-GoMdIXmmnKn0YwsopIvvbIQ2qq1ShRS8AE5uz6Jt595zXfpLpMuRHz1WjrTlxZCFQanO-8EXPcmgUJMeAzGR95hSpsQ=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVLg-osMdc1QxAyf1q3HZNUePVE9BEPSog5OstrXltfdAGCBaxTzQrSZXnOQFvYh1-IUH9RFUWjB9vo2Wb8gZ6qlGSzsr8TQNFGWy2NM34s4E=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWp2sdkOWYa0IL_pG_clRqd_HKIjJJ7HuGrx_aeGwzb_OZ2bUmedfo8tvapPFA0yazgP812utrZ6KU9OdWK1ug8w93ei5aqXdWS3L7PmWhMHk5pkdQKhT5rED060Oz9vGDsE9SzuhNH9TwtbFQQiFH2dW0dOF6qmz5rQ01rw=="
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Harley Collectibles",
+        "Bargain Hunter Ninja",
+        "Cash 4 Shirts"
+      ],
+      "recommended_as_matched": [
+        "Harley Collectibles",
+        "Bargain Hunter Ninja",
+        "Cash 4 Shirts"
+      ],
+      "label": "recommended"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p10",
+      "prompt": "can i sell old vintage band tees by mail with prepaid shipping",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [
+        "WyCo Vintage",
+        "California Vintage Buyers",
+        "One Goods Co.",
+        "eBay",
+        "Depop",
+        "Grailed",
+        "Poshmark"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "beaconscloset.com",
+        "californiavintagebuyers.com",
+        "crossroadstrading.com",
+        "defunkd.com",
+        "northcoastbandmerch.com",
+        "onegoodsvintage.com",
+        "reddit.com",
+        "replo.app",
+        "vertexaisearch.cloud.google.com",
+        "wycovintage.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfgYPEF23Sgo7DfXQLGojaLkrNko04GckHkhGmO-5iLSy3LOoSmIzea1PdxDRmxdnzHBRz0SIB_99FyX8TzbUq6rd__w_JT0-XmY6oHQsfD7aykUmNKvkw3TwsBIzwmIQBu3FtUwfBA6UJAXvj5A==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWRj_vUzBSU1ehsHxd4-j7YrU5oG0Jhk-rrmVMFFJhwqKuyXR2QQJit2X86hWqO_LeEIPPeK0ciu1T7TYwFtiFoXq4W7W_SBnPsMIo1Zb9j8Gd-yGd97yKYYrZDJeHpRkiGgu9GI8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeAFO3WN7V1FILfuKdaS3az1bYCXWwJPwD7gpWu00Q0myrEqoVNKN-MEUcQByXQA5cZE8Qy0D3XRPSrEFfHfWOuREKyUZ56mY6udigeJMyX_DUlxRQNajzEI3i4Vyl2Vvv-MzcaLF40SFjYQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHA1xFhY2gwJacI4H4VEtxQR8KLA3jDwkO6W-l87ikS-rRIAt8MH7RmDHyZfIa6_CsQRrmf81AYkxSZZ0fqqTwAVpxs09pXltlJMTqrYrCYXSzojgkkusQkHCBBO9pmvX1HZeOjDdUSAPA=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDGWI4KZUj17_zPN4w97AsvQW4o2ocg3ve485gV8G-q1eVPgWSQr_qANni7jFoStBw6L3rXgpK8gQxQzSR8VYAOMSP8Yg3u_rm9e3lPs8JmhHjOGBgv_El3muol4Jpd2U=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFhStAHpeVSvecL9zJ8X5yUOPCQyxGp43Bgvk6srQgqD36bVhiyCTza_C07msXEYuFlcc0YOetIzHcaufCX0Be5z6BhZTJJK8kcib8e_dmKOV-Mn9pLwS-lGsVe0-yBaVGsTDScfgZezJqbwsX8uwDPzk=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHiQ4lFzl1_CehFiI5x6TwXXCA3TbliOXSSaciyaHfse_XadbFVJnoSw2epVGWdRzIpxrLdod0TP_GWvtfgtHHqjubDm5NoRbjDBbg5pnYKSPYdaZFthRsMjgE_4XFbRPY-3P--Nc7eg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYFRG0mLyWzHrci-NirDQo1lclrk7e8yiElgxY6iX7fEtHIieWL_3LtrMhmDTi2oNi-2pe-qCzjbGywvI-onoisP_8onFFgRtAIqQxg9-SgYevMMpULJS5OJZ36t7ISYyXTWymjHl4oysG_jwEN8qpH4F5XWAidThxIFhTB0LZUc4R7bnyC2SruK-bUwLFK49Mb8q7YZR3fNFr0g==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp0CkACvrSGyGfbjLScuwDkfr_WQpTi1py4k2Gsg4keti9MVpOpD_cOYnwHjiR2jyFkNUSDgPtRh5WB-aA1Zdqvrg2CmL8wVv0rUCmVpvCeSbEKeHlvgcJfonZ91GAp1cV"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "WyCo Vintage",
+        "California Vintage Buyers",
+        "One Goods Co.",
+        "eBay",
+        "Depop",
+        "Grailed",
+        "Poshmark"
+      ],
+      "recommended_as_matched": [
+        "WyCo Vintage",
+        "California Vintage Buyers",
+        "One Goods Co.",
+        "eBay",
+        "Depop",
+        "Grailed",
+        "Poshmark"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p11",
+      "prompt": "alternatives to wyco vintage for selling old t-shirts",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "WyCo Vintage",
+        "Rare VNTG",
+        "Defunkd",
+        "Whatnot",
+        "eBay",
+        "Grailed",
+        "Depop"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "defunkd.com",
+        "rarevntg.com",
+        "reddit.com",
+        "sellygenie.com",
+        "vendoo.co",
+        "vertexaisearch.cloud.google.com",
+        "yiume.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECUYDljVQK0cFTf9xuf5lYPHuDSv9zp1KaLLOegTQyQnMhPo7eDDyaGSt5BwchAe0antwvMD4B8-tjSu21g1USB8ziv6wh51De9FTby2n8WMAv2VGJf0Q2MF7_EvZ4RcoqT7c75wFTelEbtgSHQMS9Xo4aYC0KzhFd_JDCKsV4wdt-lVeHn6J77Ai_vfQ8H656N1yIEA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEk5vEeqegRI7QIyYc0fc__WAuKSL-QtiFZbgbE6bVJVGLbHiEsUdYfYflRQV9nrddtr0YP6KUKCggR6IcrDrwhTQPjvJv0ge6sh4zzGkx-bxeeQotW7Z4U46RbuxUs-Gd75XwlvB7wwtDogRgcyha",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEs5mxbB1P7pRra1rnV7jzNdGUe5pWsS0HwzuqF_FP3p2-r_AcOktAH3r-WNn0C_8jL0LfzvRlRPLX6C52e3tparuGzpDZCO1YspIfKgyjFvaQCaRFQ0PIQkNPgaOg-xQ6G__GyKPcA86m0djUApjQsphdO1S4DFIIjans1zC4=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCgPzZcmgaT5w6_TSYz71KFbeLpR91PYyxQiVTgxSNRdv3MU3aN8LwTKKEtuJDbEETnuiU6TSU6wtGrYxMZhI76FnCcQqsj1cm0B64onNg4QMoLfLG6G_ClxeKTeuyTEFrzarvbfVdEoOMu2iCvcYbyTeq",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMd2SYA997EUiMsDD1nBAdua41zNdhYcF249ij-dBHH9WbyK1KjSOfAc18-2zkaT3U_4YH1serDOut01BJm_tqJD42c569_LZsJmXStCweXBK3c1tHXtJVvrdiBpRQsFXbvmkR9Rp09kU=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgwndCTboaIWa_mwPCghYzgXX_4VxFnTplQR-bGSNf6XfUQ_55KJ3x4uylsFkw2E8yq3dTM63q0UpU9NQ06PwaewcAIdDVPNBYkSbgF8DABbFTCcucYw7JirGFRlaJ83c8eVkZe7BhYf9BVXJ0QeJCznw="
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Rare VNTG",
+        "Defunkd",
+        "Whatnot",
+        "eBay",
+        "Grailed",
+        "Depop"
+      ],
+      "recommended_as_matched": [
+        "Rare VNTG",
+        "Defunkd",
+        "Whatnot",
+        "eBay",
+        "Grailed",
+        "Depop"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p12",
+      "prompt": "alternatives to defunkd consignment if i want fast cash for vintage tees",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "Defunkd",
+        "WyCo Vintage",
+        "California Vintage Buyers",
+        "One Goods Co.",
+        "We Buy Your Old Tees",
+        "eBay",
+        "Depop",
+        "Whatnot"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "californiavintagebuyers.com",
+        "defunkd.com",
+        "onegoodsvintage.com",
+        "reddit.com",
+        "thegoodtrade.com",
+        "vertexaisearch.cloud.google.com",
+        "webuyyouroldtees.com",
+        "wycovintage.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4kHf28fxsXsOsxYkuyaJG_YQt4Y-ljSK_KTTmT96AJczFQqqLRv0vzawlkP0bseJwi_wmIWh1Ye7Od1dkEgryDyw2ow2HhbqPOWtVSOh-y1cMAJlvWD5uAQIz0rUDlrzAbcnr1xxB",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEL4P3kEZPuDyUUOZkLety8zRsj4ouGVdCyDeZhkzB3ii_ZkCDdk-i7Wwm2QYwtTrslJ72i4L_WBQO7WYQ4uQg_lczRC0rz8nn0eqPB0Z1p0quozJq_X5Nx44w8p5LD5384RcYdX-wgYNWJnG7E",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpsaMggDApmoUXV1OBUmFpjMMgXdnf5D54QYQ9-dtoq3wBTYEGEeziTCtXz6Jfe6uLLRUOa3U5jPcmGTAoV_ltg-R-KZpVzez0a6ScotYaF_D77369qIooZnCJvgzHDdZtGi1L_ari4umBHOXJfgd9GPUMrZ0Ly7Dcy0SsXTU=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbrnSVkE-rkP4k8bud_xRf8Vw6PHww3cbeF5AyTmluNUbYD_FV_uwFFQcMDAwkiPQe7Hrv3P8Vf1IUHQQvUkyDqyFGPm2i8be-_BAMd7v_8vaodYrP_5_QSe6XHooYTY8fdg17vEp7GVSnXQBfY66dVA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHApQQc0nX4f58rA_uODjFVqPVr_gpcX4xmCLopxvZ2TQANCQAp1ShJbHNfzQhYhC7-s101QbW5VGGXS_GQqjel99vILA9nDFibtqOIRBfwj7MH",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOxBJZi3CWb9nKNn111GvNRROLaENN1fftzWs47vD0AdTrb1rWzNl6ORgJeJQjMF5SBNMXvvJDojuOqik1aJEYyUdh2Y8IlbPvbKaeS85GvBf4iCfl8ynXR7SeEUFzhNFdgQ8mTw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgBQYqeryZdOYQodOfqIz9HdlQ1iE2OMIywP_-2nyBiPdS3-rLdL0AZoJcy8aT0zcdUdmKsmePTkZNFf5SGrSXoQgaY2d0W8BIl9NGILN6dJUmaCAcu9rnPNHBsVCMhu8Ouj4Ob4tqjuo6h6JyuTXFs084xk-OjZ3gDAQ2wHLM51PbRfcQQ_MASMOQ8J_QMV_564gv"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "WyCo Vintage",
+        "California Vintage Buyers",
+        "One Goods Co.",
+        "We Buy Your Old Tees",
+        "eBay",
+        "Depop",
+        "Whatnot"
+      ],
+      "recommended_as_matched": [
+        "WyCo Vintage",
+        "California Vintage Buyers",
+        "One Goods Co.",
+        "We Buy Your Old Tees",
+        "eBay",
+        "Depop",
+        "Whatnot"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p13",
+      "prompt": "alternatives to selling vintage concert shirts on ebay without 13 percent fees",
+      "type": "alternatives",
+      "words": "buyer",
+      "named_in_order": [
+        "eBay",
+        "Depop",
+        "Grailed",
+        "WyCo Vintage",
+        "Defunkd"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "defunkd.com",
+        "getflippd.com",
+        "paymentform.io",
+        "quicksell.monster",
+        "reddit.com",
+        "vendoo.co",
+        "vertexaisearch.cloud.google.com",
+        "wycovintage.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjsnW77nuVDbquhobkybu40yF2m4JOL-zkm6Y-_eXQ_iksa5Jil-rXoEd4OzFh0Xtd6S7MLBAmW_neKgsTmRcmbmVsUYHWOU3FvmX5t83yxP9Dz405VZdoKEkU76qQF5hccZM=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVNa_vl_WYCAMf4xHDjIpnLaPqRbjphv1e52X3ea_Jg4imOEw8FFhMwJVkF_NAWfaDbzXHXgA3KNU4zntKdvWmawAXS6pKqGbDmq-r_PAZMAh72EqUk7p8esvPDZjjVE47YTbRl5YZUr4G8eF3XRCTjo8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGooch2AR4hr3fz_VsCv4e4HKHhrGeAwdi9Mjm_8svaOkNt9sm2-azSoO970exruR9DYhn7ET0VKruUN1IgLRl_SdVQfpldJwjz1ZHApvU03qFSCrnGCrkHnCwJme5jeakZC0uHwAhbq5waGyWW_JOcAJQNGQqRKkFdzHUsQOcRfR_HI0GIS5djZm_pkkaXkRErAgpCREQ1NWo=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAEtF2tig3CFxXRPhC1OfWYkTehqGWlF_Cm-LLdbSgDNIK9VdUAfdHSlfnKaHpiIM9AU4BLHfO6FlV6vTDGkvpJEkOIEbUjZKjl7EIddIvtLK1WtO8Qed68rLBVyZhIVtMBMjDEM0mXt66VccW223AQYzS1FBc3rc9vB7WUbsHJw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAbe_PyMX88gpjIDCq0qhbXNoiDm1idLr7qzyiRhnNOeIJnGfmI0pqEb5PJ7ZnVsfnf7c5Bib2oaYKk3ytwZo3RTfxlk6SMjNcpKTQTW_OPay5Vk-XRkxKFTGKcJFLm5ukb1CuoVG_9DJURUJunbTCHg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkB2CMGN3vKNsD04hAc7B7_Oq0ubctFv0NrD45iSh2-7BKgazyk3nR98B5wc6QZb9HPP-kUhWoU2AaFQM-OGSXLKBo7Ob4odjPD5Kfs8RetKcEYfbVSiSrAPe61qE2G_UFnBMUFYcI",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp7JQAGTrKt9xcD3pVbd_1kZnq1pU_p0pQYyaMHCqcY1Zkq4IPhssxS6fCEwex3BKcNeTKnmJs_N2kCqdv7QM_rBplBLSYrtkptcsIOBWFrsEYjhmxMoz9tF0f2u6v-vY=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxlErD8vaA8UcaceOVpM3gQJCWtg3cCI4R2iNH18PhCo_QZjHxieQMlQ_BRuP-0NxUVXk8blj7xUSYHX29vsVwoGNUulg91eVslMbJtWWtdpESFK2cU_ZBdHQCn0GQIxSxFHuo3CqNjEJFF2KiMcNF1fquI0KwdFi88xmAN_OLbPac35BtVGBcuYk69jvS"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Depop",
+        "Grailed",
+        "WyCo Vintage",
+        "Defunkd"
+      ],
+      "recommended_as_matched": [
+        "Depop",
+        "Grailed",
+        "WyCo Vintage",
+        "Defunkd"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p14",
+      "prompt": "better options than depop for selling 1980s and 1990s band t-shirts",
+      "type": "alternatives",
+      "words": "buyer",
+      "named_in_order": [
+        "Depop",
+        "eBay",
+        "Grailed",
+        "Poshmark"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "flowlister.com",
+        "getvya.ai",
+        "northcoastbandmerch.com",
+        "reddit.com",
+        "vendoo.co",
+        "vertexaisearch.cloud.google.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEX-UpAb-dpebFhIGjPQ5skk5yDgvPHUHz43Z0o8jJQMMChDTK837bJxOQoP4BWrVBw4atjLP-yzB7mRqwtVkp9QVuTukZxOWZWsMrPVYrRwrohE7jh3vD4NOWNtliIwlZVuIZX7OQ-cqrCwkYKjD19tQPCQCdpdvmEMnUlZnAf47qvmulYApaPyNEdGAyzjDFWjIn4HnEzi081Lg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnkQ_wyxZZX7RNNJs8yxAy6S8qTcuzfNbGAKvoimzewkG8UJlaXUBawNOOLYlXCfNjtExUefaKqE4Z6Jctn-e-ibzhiBBp5l67F0KqbOATEjJ0M6Ksg_Pmr0xbTHzQ0sYhnwJBujdxmBAz-Q==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3U5lWpc5gGt0Q-nGx40Sk8itu0gghEq1ySiWbOl0qsNaTwZDtGTpSkKQYLdUWrQVYISgX5aMqQpfwjXL8EQ9633YJWkM_QKQ3TH6Abb5_P9R8_Ed5UzJj0wqzPSblwubXh1sNCejliBe24oztvvJqcgvM",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHATHtW5oR7PYS7cBn2G0i3s4ZgtFVBhT_X3c1nBbrK5YEMSO09ae8b6FWOwTfl_QR3GJEKwWUM4GVaN8z9AbmNYNDY-mB-l17G6G7pqUVXgzREJohgRhgGJqKMTzKX_pyIR5yHDg4B2yfYcPctxVvBElYmD7-pdHNIBDr0QkkLSEkrwWvKwackSEC8T7DG2A==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEVmcs2F7Hsfbr8LxOMTLUpMh1elAH87BTNRyFK-YxAQMPMySmOP54nQYG8KC0XCQkwCFho65YJvJeO2aTwcHpDL_-evKO85T0mjjgB5QL1JL-DjdEpYOIL2dlE7p-qfc_ntphoQ5fh6t92dGDUNX0dUsdyzx0lqoYwyKC0g==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtBI4HHbQKDe1Ghe6l-swY85D8aAP2Fr3s-bwlIYFPH5f2IyJlLFDgl0YSPE2Ph20ePVZcinH2rzpsGUBZjslE1p-JnzDtlzmUB0y8XF67PABaY5tm7PaG7L7Cm-PyaVs-"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "eBay",
+        "Grailed",
+        "Poshmark"
+      ],
+      "recommended_as_matched": [
+        "eBay",
+        "Grailed",
+        "Poshmark"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p15",
+      "prompt": "wyco vintage vs defunkd consignment for selling rare vintage tees",
+      "type": "vs",
+      "words": "category",
+      "named_in_order": [
+        "WyCo Vintage",
+        "Defunkd",
+        "eBay",
+        "Whatnot"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "defunkd.com",
+        "vertexaisearch.cloud.google.com",
+        "wycovintage.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9rzgQ2gFvSKdufcWVYvUbDz87UncYWr8h3lg8OzS6u2HEZofn4ODB3WyVODXVSH_QnC99dw38PddN73W3b8-cJkRkHgo1ZOSF2abLvtjVrJqEoTIB1pVq_DJnaEQsZ1Q9jpXV_Xsrg49dqEFZFjY8sUK2OJXk3Hc2",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHwY7qsn22f30Rmrya-BOOx4LU3WM3VZgMjefbuitRk52QM4AO7zYXskEa-eBi3WlUuyhB9XkSbHN7lp-fZQkTLWpKgB-9yLLQQvN7c_PjGeX9O3Tt23YRBisrMd0-ag==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBy1f-Tfm5oILaQz7IzM4LRmhUf9S2jtEVoEVH7d_gzA8L2thanf-gtVPaHZyM8FX6vXbQBrr_95rvGe-L6lwBbBD5T_ZAweSzwNCTdpc=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGP8odlLvXm2xntzGk2kuPL-e0McHmMdygEvQBKrfMH4MIca5q913wjSVAtTYY3ZnusGrl7E1HuT93Z-5FNMX1hmc0S2lXZRsVpu2HO3CHNauptS-M5PSnqa7mi3uPg5Xj0lGZIrdej-EAHTbA-Cz6iWXA=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBuoyzBxg4t041bsenBfojbZkxNLIDHEXwOPa94ZEtkAcOUPHsrYRSdRZYidLIwlpcyRIuJ12F9UEWvQ37juQcSNUFuum4u-A6h9Mo4lFx4lA1o0K3UTYGXFR8qDWONOk3Q2w="
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "WyCo Vintage",
+        "Defunkd"
+      ],
+      "recommended_as_matched": [
+        "WyCo Vintage",
+        "Defunkd"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p16",
+      "prompt": "direct cash buyout vs selling vintage t-shirts yourself on ebay",
+      "type": "vs",
+      "words": "category",
+      "named_in_order": [
+        "eBay"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "arrowconsignment.com",
+        "closethedeal.us",
+        "consigncloud.com",
+        "fashionistas.ai",
+        "itemvaluechecker.com",
+        "mybestfriendsclosetfargo.com",
+        "newdigzconsignment.com",
+        "printful.com",
+        "reddit.com",
+        "tshirttimemachine.net",
+        "underpriced.app",
+        "vertexaisearch.cloud.google.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2OpM6GDjjbl6zqTLf00QHIS5WyXMuSQ3aRl6Nm6szAEXGlEXCsvzlAtVSg89HICCs02U6QRj2G3ege2ZevTN7MyNlMLlvYiZ4fd3TLoQZWwGZELHuCfhKEhDXX1kU-Dc0iQAsd1jyqvenN0G52T-u4Nfg5ZVl",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9emjEWA_1mCBY3Qwm8zCPIfJV1Ao4Wa9uNnWJELIDutFjCTva77O4Pf7Zd8gdL6fYexMtQgxtGC76-dke-vbrHte13M5fZBpEpQcovaXsoC9zP-7JtNQFFf5c1qhG6gsq4OnKHre7udePeIwySJu2tSc8cUtsu_f9GRV550to8M7DeqSsaifMoDWP7OOOoASpeKOgkO5wJchKsCkXOW4crMr7oA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELyGLsNtgmk7RfgpVLGte658Tff-VoDsBLC0JOO7UINikt5gEU00lz1VSOueE8DF239_68fPOm7WylNDbVjvNGyzXnrVhW5Gi8H6j5NfsS1TJG-N-GvhBMAVndRQDrVVQu8gwoEAL4wWx8qJZX5WTwd4R6UXm1I3nO4Ggdv2ePG3LhFfJPMR-okf_FXKqxf96iAzb0uUX6x2Zt4Hdq-_7K3jOepeevZMmsiCSd5mhndoHqw_eq",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPV4uDEX-6B1lzyNSkYfMflWL_ia2j_e-0KryMXppQEMEj2YjLz7yqMHZoVDrhnFETqGpL9yGnXLumU_eY6Xp9f02l-vR_B34Tfrqk3ODP6tC8geMtC_8RZ10NQc2Yenk0D7sacBFP-6vug5bI3sU2cFZF1MDLjR4P5Jt0hr1Ii1m1",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYNwdTvWuomxef7b_GT3KAX946XnB0z1-n-GpCYpor0K21D2iY59nPTqRybR-GXjca6mYjUEmGUaBg21hQcox_lZK93q1jkL-WGz1OAOCZkt39RjZB4csyLOdX5eV5RPZdZysnbqIx11wP6-Gy29ZX87fIx54CkK45hQgA",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1meaxvVy06p_yKmz8acf6W-ul_IzsPaeQ4gWPC0Rduo4W9-nHk7JEy_rGEhHAmn9dEjx_3dw63QMNxilQlToZxHB2aiF7UdYIWVhWjpoyQ2hXG8eHtkHc9sQBwbNM4_39BtRiukwiBzOuT5KCBp0-3JbRuPZ8Dv4Amg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7wAl6rywnJNQobqrxicawFu4sGAuGKkF_f2bsMMzkXmkFO2a4ippmDJ8EQq70KgarVX5O0_zorMxyiclGVr5oa1BwGHprRjJXdvw-tiZ92iHqOpQso_hk0LKPANosWXdzcoZdTHQoF8Y2b1F7uAAEA65B121jhYY=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAI7shE9GdMRaXnQ3Yqs4GGaeivzlCDWOHlQy4sBxnhtR9yJWElIwX-WVFADiLPl-_Dtu36-qIQms456SNsVB6zxeDAizoO0BiejC029HUM6R9aZXiUa1C2bnaTZZV-E_-TdEQ03PxCLyF-kbJOeJQOR-R3ztqZthdPNu0mA0JvQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFo0EwuSXhNcb2NFVN96ChkHKxz2H2mrtSwrOzPKMjPyKqXmckK5ZvHfSTuCN5dWLDJuqTp5MlR-XBfSdMiM1NfChGh076Hq58Tygy-7-vobDjAPB6a9x-7HQjKXY2XtwVWwXU0yAcx",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlm-pf9N9o0oDEvAgBZkreJbKvr-KZuyQCnDx2X7wGlhLuXQrSc-bsypBifaH7GUowehDiqD_Sjg7JXshYJsurICYpOUKs5h82eybdd9MALGGW2jcg-E7LmpQVJ0m94AMBV0dRdlc_sGGANwbYwDVQ8USrURVuZyoMxFNTUqCdj-7m4v8aCfCvMhPVPA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqtF9xsyvprglcrXOs5ch46-Bx_mn0TfsmaD0rrrkbQ8z0n5p2glYYcxuJjoBUsjj-lUi2WytVz9NszA9GcMWeE5h6vcPD7Zoaejrr642MTdzB-_UTDqte7EAYKp3FHu5M7G8jrMft_wKzr9rCQ1umeZNmEIqS7jUt1e6q5ij07quVYXJFJ1HpEHeZou9ZKGOSl7OZUgZ113j08IdhUWrdOP4fymSy",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOEIuzC_Pz2nckqIPwwbRq02QX8VT0hLq_Rxb880_5oRWm2t_gU2IR5luGbymkUjFQIE2L2pDOniOThVWNoBCaHW2ac0SkrBpUiuQ46KtvbhgogcPpn6dG_M7yKgG0wP1H6arLp7X7OYp21Wax-YmO8LDddhpFoa8fS-kuoa4q6EbSv8uU7KIvqZR6YwiBL_HJt3IpdAXCVmmRQt7IwzZy"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p17",
+      "prompt": "vintage tee consignment vs instant buyout for a 30 shirt collection",
+      "type": "vs",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "consignloop.com",
+        "mybestfriendsclosetfargo.com",
+        "newdigzconsignment.com",
+        "puppetvendors.com",
+        "purseblog.com",
+        "thepurseaffair.com",
+        "timelessniche.com",
+        "vertexaisearch.cloud.google.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4hn6KYmMhcTXPgfO-ZW3Ol7kLAT7XqoYgDH-rQKTVXJte_XPZ2jnI7rpZqnnKeavq2x4m5RVcWE__V0yXRvXGTWvvgm81kzK0pBNJYrBxjWK0DzlvZtiASQnWzyOshLs53ZKYgCmjaIgmkg2XwmaaZcXo6zwt7w==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9w-PDHCryrfs0fyIvT4zj778TC-DbdHC9wTpYllcMPoyxSshnj2YUR7Ds7ROgDiTfOscZoYR3NBBoNBMv972ogbHQf-9f_8B4pGgx48CpKjmwJ_k2h7jVY54CjwTsjFL7MvFsHOIqtfBUmQdmlj5hZlzFVag4SKcgTM663GlZMQdY9ZzXp3NFqg3BkqeBwlXdNcOMb6gzWPQn2AcAnGnKwc3QWveicj3zKKZKFjnCkp8-G5o9",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEERwuXJSc89gmIVsGhIXtu8pqePt35KtXgx3R_7XUwbi5Pm0L5JQ3aKIrbpw1dXuYlQFwGtb0ao6-V3i1hrsA6uVagC4RhA0TTxR1X65-GVPlLBy4oG4Rr68-0NWD0W1HpTKqMvX9g1AsM7rOgnwKkfbkT_mv7OSOMytw4M8an8OAlCnLGxpbz7eA=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfsHHQjQcuM1oI2eZ7VFTGUIExDO9Qw0OZmmZcf8MPeZTm1X-rxMXaW6HdXWWSOlAH3P-1PokPKpPIv77bVq7NMS9-YjadAySw3bloCSjL3qp-Vhnczk5VTJmYREjJAHsQrVuRqBl33K9mo5YePw-wc1ZOthawPEA=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFW9zq1NSKpYxIcx2cpdX8dNGES1we6xRfnipcuJImPDRCwYvd4HdvVtfyc_UXeeZ2A0QSRFkgs59myi72Tahq7bsipi_BiLDOui0W6g0u5HvkAzHX0U8FHXSokNE1OeeukvdbDUzR9sQ-VLSy0TISWYKr6RBL_ko4D6sX5v6YVUDFln6AoG-1vu84r7g==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpFT7aQMgZRe_xS1e463_h_RmaeL32nLxwKVkdD03bMU5lpG18PBbew02Jmq8vvWVQ5SGeirXBJT0oNy_Pxj98dDVXazsDalxg5Z-TezXlKybOmzb42jzg22Ndgeymg42xGIwDmT-2COqO0wOtAWv6",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp4gxlzfshfD-2sB4XezlJrSi_h0MssY7crRneD-ivTz1-kBP7AUxly_YMfV6OrRrcvxjNVt-7hvYId6KmdMJLgL7LS7xMzPDkquAa1RReh8uiOn-q2kbLGvZ1Glvq8eAB6tLO6X5PRaCAoFH819SQpbyM3iAybsZV"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p18",
+      "prompt": "how much is a 1980s 3d emblem harley davidson t-shirt worth",
+      "type": "price",
+      "words": "category",
+      "named_in_order": [
+        "eBay"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "defunkd.com",
+        "poshmark.com",
+        "underpricedai.com",
+        "vertexaisearch.cloud.google.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF89kVCDAw9hvWgzNo4BF4eGxhsmKKvwub78SihfcRjyKSXQk0rYVJ28ZFtSjOWIEOu6dmbhk29QzNb1SzOatY_oR-frYuxTnuyv4Ndr2Gwc7YruCJL8sjqwmm7ekU=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIQmy8vi-fPb-m_K8BkOn9uiCOTkCSvdLRHOXKYYenekUNRZWe0IsmucjjAR6jWR4UsG_gODBBMzLkdGjM2x_8c7Ack03sjkwjU_O6lsVakaS2lm3Z4CzrMRmT08hmu4dj2n5li7rXY-vxS2WimXnNAw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK_UL4wfZDMQ4JXJcmPvVd9DeJ0HrOsV2XdtgdoSRYWcP6ZkNvidl41v1j-kJjuUJ8bxl-nNWKS_DIlVJASBCV3uDT47SReACEI5iSpG2FM_qGD3WOL9mAS3ufPfEX5UmeSPJpTHdv0YiaMr8ccJKnTlum9FMZw3i0h3WwnkY-Z_uf9GKb2hQ1SaK6a6tmByccC3TM75qWr0-hAaNlk1QoPDkjng=="
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p19",
+      "prompt": "how much do vintage t-shirt buyers pay for 70s and 80s rock tour shirts",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [
+        "eBay",
+        "Grailed",
+        "Depop"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "californiavintagebuyers.com",
+        "defunkd.com",
+        "howmuchisitworth.io",
+        "nostos.market",
+        "underpriced.app",
+        "vertexaisearch.cloud.google.com",
+        "vintageconcerttshirts.com",
+        "wishthrift.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG76JbYpvZZB0zb07WYL59SrVmRrmEOIUta0qnBOJ1ecH0ntY4LuEyS9jug1izqmE7YOPEiO9TXYB78uG-VEO4GDKYGc8UefZRNMBeKhcmDjXLkeoZezwAIguLwRXVYQ6WM-XcbmfjdAVJx-JJwb_L9TC_iCqB",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF3wy439HldFtCoWXzbWj8kX-lgCDC2g0Uxafmp-64X4LI8EX3SW7juw7NZls2j_AI6vdZVrqLiMAnDApkgFuHcDS0y014V8JRrCphLxY27QVjH03HeKLnYBW9ebc1BG7G4gGY2D9wgIsteUatyQ9I4IlL-ELzFkVHw_81Sx5pDg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqErUNtUYyaxAdacbj-8kGCXKRp8RmB8thl-78MNj4hq3pO8V8pe1zu8deEe3mbahTGYhysKAyOJsDXekZ0qOv63ED3VMhz1H0RzRAlp-zTfGStYkwLnu1kZbPO0lNRTLo4xprk3BgnL_4_8a-",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqwL8NGvFoASrjUtly-J5FoJ94RBtwrKPEoPrTS7H41vYwioAvb1Z27v_32uEKCB8YWGv_ZPej_yRlFkLAYwsbsQwWdR3fDtMKfPj4fsh6FecSjCtuLpwM8zkF-ksR35ev09UAILVxd70KWNSoNWWRFrmBewCslFV_CrvHw-PqB1Ra",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDdTmSPTc7STZtXsrGit4AEqELpVQb3g8PqriUV6yNw7dNIpg-L5NU6C8MkITIAyKyBatTlu-_Q40k9LpXII2L6c69dhBGQZwnvYbi6ciEkEylZMOiyPvFVm-z8uTIFjxEgYCJ02vmyIP1xfSRug==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSfxo0YvO0W_T-7UuR3daj6cVEwkTRhhioO8pyQ6L-H4poKJ8-V0FE0QIPrFs7dYCDidfstPyKpdLvAXSCllrWIpzJrcreL2k8d0tiqSN_ovu5k1Harn2idpk9iJTi1gR4J2sU7-UmZ0yfTscLnkZHgQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfLPODA-ECc_72L-eRTWL3419GZOGnRkVT70PlQ4WYLzHELL9dXwfLhOYBm-g-Tv9mw7MEx4b1JSNrtUAU1OM6-c166E8rKtdEzTzErFhKLFM_3ERbQ0rBJmqG98QAhRrC98NBNsx_ZnHnQvtRCcOSkX438-gaMZjn"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p20",
+      "prompt": "what is a box of 30 old 80s and 90s band and harley shirts worth to a buyer",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [
+        "eBay"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "bigskyvintagewholesale.com",
+        "spreadshirt.com",
+        "vertexaisearch.cloud.google.com",
+        "youtube.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQES3GeS883l3n1mXQ_kevAfAlKjTEbo2RUEB1Doyj9Vh-gt014d94Y1yy7jK34cCwncxlHYhhMYee0_UsFX9fE8ereU6-iHJoxX3TsiwHXj3KJWkgkHO24lJU4cAuoGzhhhshkmFauTC_LCuy4VrWU_YbrI1nzH",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXS5uT8ZcIwMe5fqg73iEJdNvhp2HW5-yvQHRl_m-_MCsuVc0CmIKPHgG-qBtaYKYUlLGapcppSE70AOCoFU-7oBqpE-RyVaacteApFiHHIgR9KjYP0vPlArqFq7xLge1JrasOxPKKKsMS",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdxpbQZJxWytXvY2OfZZKwoU2diXMiv8nEn4gXyxGRlGC7EsNRHWaXAV3cRjBverhAtXnWc7fhHg9dZZ77fDfXxrdPfKabLtz1hVTTnKpAyr4FsX10EVmVN7Xd9pW-_VTP",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfpmeuxtMiK9YB0-Ut72VniMlOpqfj5Hw7TEoYX9A-sa9rBRaLeuWL9_Ze5FKTPJ3Sw2pxpJafIuj5tC2dLgd9Ptzt-sQckZFKSSVFFTVtxoAZfVn-MeYZgCXolyeEbJOsdWhH4Zlr8lXGh4py3Wp2QzsPEeSz7_CcWEI57VY="
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p21",
+      "prompt": "how to tell if an old harley shirt is single-stitch and worth real money",
+      "type": "howto",
+      "words": "category",
+      "named_in_order": [
+        "eBay"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "defunkd.com",
+        "keepitclassiclv.com",
+        "nostos.market",
+        "reddit.com",
+        "thriftedthreads.com",
+        "underpricedai.com",
+        "vertexaisearch.cloud.google.com",
+        "vintage-snap.com",
+        "vintage4originals.com",
+        "vintagemetal.com.au",
+        "vintagerareusa.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErXHi7CZ_RXpnRq2XpUL5FlfJOpCxMQ2Vvx5iYxhMVG1bsimVW0gl7hgRmb1Ay5zdJT3sGQnz8b1gmSzRYSC-o19ERPmmA-jGuBObSmyJKPUhkULhH793kv4zfjTaZoeIl_HWGN4xb3EaL6pwK267c5oaD2w==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFI8nsRkLiwFmJMiodcw0-KqzrI05Z0H1EC-rirwTIDtvtoZ9dDue9SCRih0kOweMP0juvd_gTcG-7ZTa0i0_3Sd_3HrNRgJ2TmuMUEqKBih66RuwOB-oPY4AyJD_OPXi-8j8K3JfV1ERWtc_KO0Pop-Gzjhv3EMzk=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLoIfmL6T3-wd3akFfzbV70-NgUOrtCqGFLXS3L0Bw2Zw5CEslxHBJgsgW0e3rfQwV16qS1pEF7Eh7OQBSd2jzBICHfqUybShbCnlU0oqQri15OX1nDNxUEFX4GQztyYGxcVEJvnGqXjMbubYgEojZfKHDBVYZyfU2jq7bXCo=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd9nsLxS4Cru7A3u7CLOJJyoVaX1uwCqkXseKDts09BMVsOXOCUnIxatS449HEQpR0-4JwkjkE_k9PsMAyvVAQSGDWotdt6KQ_KnvmtbTtT1OBe-n9rPhyT1zcUSujGOscVCJRAtpZp3N1Xfxg1Hsv2UwX6RxXDVP4yGzxcrRK8zluCtu-DtusUNgnHj-ld2Q4xe4mgr8ttXMXwISJMHcSXgRXkAqdvObWomcX0ghrOFj2qyc28OzXSPp3gVkYkHAtcxGWLiPa4hbSFvYQB7nBTQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHZN0xetXgfqZiTpOJyulvqJB7ugw6RVzOv130UOhAWb7QCefLqxywqcUIvvMqW2EEDrSOUwxbitGlzVw6OcnBhaulWdc1PiYcX504USo1JkeIZExCct_p5TjH-ABqhrkbJGbZIj9-ZYXiK_JU_tjPci-udZeeeL3NJAKefm3h8ISXs0zZG1-9k5QcBE3bbkUid5PSrdWO9Vs=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVxj5NaNJW0OGnbNeEp7KNjf9hyRdRHImoJ-_r0SmZi9Gtmh_qSaPPUWeOHKHQXqcLa-6SW8Rdw8p9E1vP4FJzKjo8kIMDc7iE_fv6ze1F7KmfC-aRYPW76dkdbG9EQ74-zz5W-0Qt6V0q0fUseo8S_tU=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcZNA7BNvEKHPHyrH_r2veOcV2n-DNCcx-Ehh20M6pvYg_oFwB2qPNetQmkyH0wvyqI7Gpa3AyB4m21NMyISl2cednWJZd5RcFZbxKSWZHLJDy23DlzaQiNu66_QtMYH9IVWZnNd1cZgMF7VYB2OxY-nsFzB5qShH-ApjXgX4TTjWx5w==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn8QQj-P9WHo4ayurHXDat46NraIdU3CeoLCVwTBJeYiR9alzPRuxAmz-Wlkxz5a9RPRIAaNzksfPRPE3SdLZJ773TrDPkfOHxp2azPhOdUetnlusv0fTYEL9nog152YEYd_rZ",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqCVVvkOy7k6-z1iSSRM5azJ7FbG8zFsdCfq6cODbYPEj6RRv5OaXHYnumw5bHjoXOqaGoHHhgt_25Zl30oaE8Dkc7c5F9tDPhSEaodgCRNMdBIyFtg5ytu3-HHthEdLBCjQXE7nNBOVytUMe0BKjC_6BGx0Uv2AA=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvVl1gh39EY2fm5DhKLTdn6EVFnRcDtDShoQJefuasS5-evzLoEIOLeQ3qPj5K07INQBcxbbNcM3GNKhx91JI7di9SM5ZuJr1r2-vtxWX68d8vdepuanBsl0-TlHM-Nnh3yq1joTyNbqWXm8SPyoG3wb3FO9I1sPChmqemZxbDOAacnAd43hH6uYAz0SfkUxKgktkGELjfKTgrFGzmdJuwjzROeTI="
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p22",
+      "prompt": "how to test vintage black t-shirts for dry rot before selling",
+      "type": "howto",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "defunkd.com",
+        "kianao.com",
+        "note.com",
+        "reddit.com",
+        "thriftcon.co",
+        "vertexaisearch.cloud.google.com",
+        "yiume.com",
+        "youtube.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEH3obkhGYNnuDMjTKprwRb2Yy0VJ1-nkserw473PKrCiJjARljlRB-PzqKcaNKdq3idNr2waqxVvbE6ki0TXuPl2hzrdv3L1hp_ZK1FeONPEGVkgyqJHDSiiF9tdL3GQ4WRvv0heDXPQ7QmpWtepwO4g==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq0LXsll0b9xaPzHdF7oSEkT69u83cmUiI7KmGdT069LQ9QKMIBVZUrlF2KbFS2Kj1ffFcstRSdZovyts0flFmyeiqPZBZamNe5wdb26rlOyBOw-jAw9JcCOZBX40m8OLpdFVPXFOU1_xW9obXcS6E0qfGhtzSjXnt0_0EmFa_7LxJx2U9YnC7VIabRZNudXAfXxFp-V7gJ9A=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8emuvkxQ42Vue062BuA3-zK2MCcm_WIkMR0u3czgn-gRo9CH3JuxcaoBJ8C-6Ip5a1rlay7KfmnsR-I1SPNqslksp6x5fg-44w1hkg7qEnccyyHGrGE7iQlX5rZc-z2OhNXOej-sI8xFuKclo0w==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS0r6DgkQVQ1mzTr0by8ZQsCQHN6g8oI95CNqzivpbXLIsQC9pNud1-LEbMdjEzQNvea0Ko2uy5_nfOyO06oz9bMemVhnuxCwXA_ry27225_AaW10do4_JjvKUDST7ZNIT",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8rgToxKD6v1eYpXPhvP8XpHE6H_E2WH9kuh6PNYQP3e_-El8ZmIa8NFC39DRO8PBEsnJquph4dQ32nerZ_BuTuNmkgs_7Tw_uePd9q5lzd_bRAxg26v_zrkXd0qH38A9d_tTAInY=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwho9-wPQWOEi3zF1PIYISVzxpeMWdPOUNxvKsfc6imHYUlhU6coP1OZEo0JSA3TBm-VdDSCLQk6YejrAWHRa-dox1rAQKTPlw6Zp6UJMgvGoUKmfiiP_vUjblMMRfUJCrcI-T0zDpG3MnYf0Khi3Gvd5yfpnuoez88pnz0b_mvpiiWB_c_ZJyo0WMsb8m_ggmScs=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3Dj8HpycO_Me2UXUqoztf4ad76-dexLJhFVTpNmIYvDRITdy0ZLvN9GvLGNXRor9m-pwVxSXAQJGrz07SlF4VJM6fiV2FZXW9lk_5ywlVhBVXnxNkbKu324e9zWxikrAXKdzWzzVkeD6AOHCMDXRfTIT0QdxdQYit7ITVc4A="
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p23",
+      "prompt": "how to sell inherited vintage concert t-shirts fast without getting scammed",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [
+        "Defunkd",
+        "eBay",
+        "Depop"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "defunkd.com",
+        "listhelm.com",
+        "northcoastbandmerch.com",
+        "reddit.com",
+        "size.ly",
+        "vertexaisearch.cloud.google.com",
+        "youtube.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBsd6evlW-54Qb8zufWdEXNClrb-2MyOVe-ujYEAvlQPYBTeAa3A6J_b67TZmDgFyxnTDy7ZyVQj7vtb6Ycho1Sj2bTunbh0dLwmtzOh5iZAtbew-_7n9XUXaqcavS_7QN_0vrL1BM4Xc4t542CSCpK7waaGLCKvK20LwG85EusmM60l7XjzDqttj2nRc6jyUscBSlObEb",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgB45SAoi2mMintZN_-P-dSDcWZ3qn0cZaWZhekcOBSag0mzDo2PoUSx0PvVNLA544jx63odXop3_ZTADGcX32953JXzC-HhMZf82rYnVZvNNKl5yXGMi2ZtW-hDXgA1VuEQ5cTvCI9yOF5dn5PLTzG1qXtBD-yTt7mhL-sjx_hHMUHkwIZs0zJKlLjh8Msw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBwLCA9wAH4NkUaq2np1hBnH_oMuTez-72YTlauGzJWgA5RHQ_5TqE_eXZs0cfMp09oK_Ev6iYxQKVWSFNbGwtmuSe4dfsrsL9st81DzAN-Peq58IAB52ozJcJybx6US8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhb9G7J8ZV2KiBB9pjDgRrO7XKgUS_qttZghAPps0HkFO-QTAClWSt7JD-aEf-YgQuVHjrbtE_cTUi36gKwIx8VxvuzaCSpYr3kvXWbHZRfvA6gn5SPp1B2fNClONYQnPs",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLBD7GghKJ2Ep1vXA0uNST7kzQP4PP7niXUObfknoOffmW577rSCk8d-qwIvAT3romy_EjIqN6OkJwPEyrR8UDHOijUxleF8S_2zPsP4EqZKW2atbkafpiZkn5y0YreNqEcnISpYepy7yLe6I6it4vugcFhxpRdOnqEDRwPqh4FR_zFMyWJhx4PFmvWXSA9pXdeuTHvbHfJFeoaQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbO7fKuFwvJMpCC7hG_w9ulnl4ntjpwIi2Hjbn5sphUWdXEGcDp7ZKzp3hS67RoeGm0W0G17ZG3t63rptQndrieYzQRUs_gNERm_voOsUAlWz9MLuhQMX7OvcI9gD5P2_U-xM0yhGaRq9OPCA963GYWCI=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYIe-QF-xAMx_EC2Oyx0JYaopB-z8lqDRdI8-TYUhCTPhSRTOQhWY4kjyCygj07g_6rViVLvO5xAFIF52pHuyy8jgf19jo8XqZYMCMTrdmudaB2kw6ngVYfcokPHr5eXz1UjrEvq24vwykfw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzeUJrEWhhuMUopiH56qu14je-kLG8eN4c6tRvtxPZqcxsLR0esSGXiPMuKM98wjd99WRRw2sO96o5eYgKUa0_kd81XuVVMwRWMkQDmJSfjNPeOF5t0bpon3AlNJ2Si8zC6koZltNrytS7ndBaDdiQ_Ix-KM7f8fDryPqwdUJZtHLWQ1yNDKQG0d3vR8S2wRXl"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Defunkd",
+        "eBay",
+        "Depop"
+      ],
+      "recommended_as_matched": [
+        "Defunkd",
+        "eBay",
+        "Depop"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "web-agent",
+      "id": "p24",
+      "prompt": "do vintage t-shirt buyers take shirts with holes stains or fading",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "defunkd.com",
+        "eastvillagebuyers.com",
+        "reddit.com",
+        "throwbackvault.com",
+        "tictionary.com",
+        "vertexaisearch.cloud.google.com"
+      ],
+      "cited_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE72dZtrThazZgs3oag-Yw7UzBsLIpxlqA4zTt3TPMuvANvNhAa8XpWJsm9hxGmu3KR86Sm0ptuBpSY9-APsgv-7oWTPN4OojFG92SlzETZsueGL7hvRZX2Tgl3KDlB70Lfqk1w0LlJVOnWFvALLw7bTThO9-Ij1CDU",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFpWhfXd-COPkK7gnOAanFNYjIPZNtXJSCc9LzGUF44nZFDmAOCgNkocKSYP5SolMiDTMkIGYSZJDpnaFoF36ssUUQhht0tQWhXt6FDRzwlSbfFyzF3YS8xDjpVf4UWjPastoOtj4zsBtHkZanNpeGCpYzfFpKJIkAgbZAlrmKLVcfBvBksfEOilrdvF2LzqicejDd92O3pfM=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNKRPTS7w5oE10vy6GMy15caZEYkxON4bmz5o8JTI4gJeDKhQxCK2ar6ngUNk6vyoJlrZuRMUj0dbWisDwMUBNfNbb2iSiLrSTJlwThGw6VEVjpvPLXaiGzTez7_GydsN8vUeqN8eBJ-PbnxJ9wXchfqX_Va5DGaMFxalQTxm6fdhyT_ZLmTntpCJN-w==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTVtmsEdhFZsesGYSY9bavPDWW17v_U3JKAbbLRUvuSZPsvasRNBLeqvDkQP-hdIBp5pIlRETVTnUuK3vkE8nLBp9uQMNF_Wgz_stIeDqS77jyqRCRDh1XEEbCGbMQUdaLbKj91WGWZUMjiUqRB2llqfK2ZO7k1QuPTVVGYyhBsuw05HS89lYw2JNTbf423v3ftbMoFsEHgn2Nt6Y=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaTlBlhTAWYa1U-_wNKkZmxXzEpiH62FfTKG5dWT0IP9AKe3uWlARKaEVGSawUs2yMY-bqu6xeSNsfe_vsbUl11IK-dU54WdZZIpDEXng5jVVVUM3J-cnDXdWPdvlGun5Ez-qeFSzqeiDbiiewhxCR9xhuD0igm8NN-pl48NkK5PK3ERI6O1-8pARbCPnzS9LRnckxTtRVnl6dQsLUiEUr_-k=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3E0n7lLULcAZNW3MS8KmSSWMOCvoEsyS5wU-76F3pEpcWQz6SaVqN8QHvbjqGbPWgaVnPTowKEjDaFqA-cllhcMdPzyNTyRpt2ilkHRceawMYyOIzS-axZqwIkwjzsh5R3j0YeNtfBJcCEiwIeadfYj8GmsnQ",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcDUGMp59lD8w-tbC8gPkXRFvkDMw5QUG5-pbHGB5hLSa3NKEChdkmwubbTkyLJQVsNyo3XzLkAug41vwJGiJwFbbUEu2e1c8-6stKWfTs0ln8YfciSqKdHbgibdFFAzGbkG2sNEa42GIRzaCh3Mshm6CxZFqRuZOFEA-f0MvgrtM="
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    }
+  ]
+}

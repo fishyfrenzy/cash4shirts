@@ -1,0 +1,22 @@
+# Branded Accuracy & Entity Audit (`b01`–`b05`)
+
+Audit of what AI search returns when asked directly about **Cash 4 Shirts** (`aeo/answers/web-agent/b01.md` through `b05.md`) compared against ground truth in the codebase (`src/lib/utils.ts`, `src/lib/config.ts`, `src/components/*`, `vercel.json`).
+
+## Summary Verdict
+
+Cash 4 Shirts is **consistently recognized on all 5 branded prompts** (`5/5` named first and cited via `cash4shirts.com`), with zero scam flags on `b05`. However, AI answers reveal **five clear accuracy, ambiguity, and trust gaps** caused by gaps on `www.cash4shirts.com` itself:
+
+| Prompt | Observed AI Answer | Ground Truth & Root Cause | Fix Target |
+| :--- | :--- | :--- | :--- |
+| `b01` — What is Cash 4 Shirts and how does it work | Opens by framing `"Cash 4 Shirts"` as interchangeable with general `"cash for clothes"` textile recyclers (citing `moneysavinganswers.com`) before describing the niche vintage T-shirt buyer. | Generic phrase `"Cash 4 Shirts"` collides with UK/US clothing-by-weight recyclers, and `Hot4Shirts` (`hot4shirts.com`) exists in custom printing. Site lacked explicit entity definition, `/llms.txt`, and `sameAs` disambiguation. | `public/llms.txt`, `JSONLD.tsx`, `Hero.tsx`, `aeo/fixes/03-profile-consistency-copy.md` |
+| `b02` — How much does Cash 4 Shirts pay | Explicitly states **"Cash 4 Shirts does not publish a fixed price list"** and cites `californiavintagebuyers.com` instead of our own price guide. | Exact buyout ranges (`PRICING` in `src/lib/utils.ts`: Harley `$10–$100`, Classic Rock `$30–$100`, 90s Band `$40–$250`, Other `$15–$30`) were locked inside client-side quiz code and absent from public HTML pages. | `/pricing`, `PricingPreview.tsx`, `public/llms.txt` |
+| `b03` — Does Cash 4 Shirts buy shirts outside Indiana & Florida | Confirms mail-in buying outside IN/FL by citing **`perspectivefunnel.co`** (where apex `cash4shirts.com` currently redirects in `vercel.json`). | `www.cash4shirts.com` Hero (`"We drive to you in Indiana & Florida"`), `JSONLD.tsx` (`areaServed` IN & FL only), and `FAQ.tsx` Answer #7 downplayed nationwide prepaid shipping, forcing AI to read the Perspective funnel page instead. | `Hero.tsx`, `FAQ.tsx`, `Footer.tsx`, `JSONLD.tsx`, `/sell-vintage-shirts-by-mail` |
+| `b04` — Cash 4 Shirts vs WyCo Vintage | Contrasts direct buyout (Matt & Avery) vs WyCo Vintage (quotes in 24–48h, buyouts + consignment up to 70% payout). Note FAQ Answer #7 on site also only cited IN cash pickup + FL digital payout. | Cash 4 Shirts had no `/compare` page framing when a fast direct cash buyout wins vs WyCo consignment (`50%–70%` payout, 60-day minimum hold, 1st & 15th payouts) or Defunkd (`up to 90%` keep-your-shirts consignment). | `/compare` (`src/app/compare/page.tsx`) |
+| `b05` — Is cash4shirts.com legit or a scam | No scam reports found, but warns sellers about **limited independent third-party reviews** and reliance on SMS texting, plus lower wholesale margins vs eBay. | Off-site social proof is thin (no prominent Google Business Profile / Trustpilot / Reddit community reputation yet), while `JSONLD.tsx` contained placeholder `"+1-555-SHIRTS"` and `ThankYou.tsx` linked `"Text us"` to `tel:`. | `JSONLD.tsx`, `ThankYou.tsx`, `aeo/fixes/02-reddit-helpful-reply-templates.md`, `aeo/fixes/05-funnel-teardown-and-roadmap.md` |
+
+## Codebase Consistency Bugs Surfaced During Audit
+
+1. **Broken schema telephone (`src/components/seo/JSONLD.tsx`)**: Global JSON-LD emitted `"telephone": "+1-555-SHIRTS"` and `"logo": "https://cash4shirts.com/logo.png"` (missing asset) while real business phone is `(317) 218-7880` (`+13172187880`).
+2. **Payment policy mismatch (`src/components/sections/FAQ.tsx`)**: Answer #7 stated cash is paid only in Indiana while Florida receives digital payments (`PayPal, Venmo, Zelle, or check`), contradicting the intended IN + FL local pickup model.
+3. **Notification name mismatch (`src/lib/notifications.ts`)**: `config.ts` notes `"Copy intentionally says 'We' — no personal name is shown to sellers"`, yet `sellerSmsBody` still sends `"Jake will text you with your offer within 1 hour."` Flagged for owner confirmation before altering live SMS templates.
+4. **Apex redirect dependency (`vercel.json`)**: `cash4shirts.com/` and `sell.cash4shirts.com/` currently 307/308-redirect to `perspectivefunnel.co`, splitting domain authority between `www.cash4shirts.com`, `cash4shirts.com`, and `perspectivefunnel.co`.
