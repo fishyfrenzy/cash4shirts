@@ -38,7 +38,8 @@ All code changes below were committed locally on branch `aeo-seo-funnel-upgrade`
 - **`src/components/sections/FAQ.tsx`**: Fixed Answer #7 so BOTH Indiana & Florida offer local cash pickup while nationwide mail-in offers PayPal/Venmo/Zelle/check, and added nationwide shipping + condition FAQs.
 - **`src/components/sections/Hero.tsx`**, **`src/components/sections/LocalFace.tsx`**, **`src/components/layout/Header.tsx`**, **`src/components/layout/Footer.tsx`**: Foregrounded local IN/FL + nationwide mail-in, fixed relative `/#...` nav links across subpages, added `/pricing` & `/compare` navigation, and added `sms:`/`tel:` CTAs.
 - **`src/components/confirmation/ThankYou.tsx`**: Fixed `"Text us directly"` primary CTA from `tel:` to `sms:` with a secondary `"Or Call Now"` link.
-- **`src/lib/attribution.ts`**, **`src/lib/notifications.ts`**, **`src/app/admin/page.tsx`**: Captured `referrer_domain`, `ai_source`, `utm_*`, and `landing_page`, and surfaced them in buyer lead alert emails and the `/admin` Lead Details modal.
+- **`src/lib/attribution.ts`**, **`src/lib/notifications.ts`**, **`src/app/admin/page.tsx`**: Captured `referrer_domain`, `ai_source`, `utm_*`, and `landing_page`, surfaced them in buyer lead alert emails and the `/admin` Lead Details modal, and updated `sellerSmsBody` from `"Jake will text you..."` to `"We'll text you..."`.
+- **`vercel.json`**: Replaced Perspective Funnel redirects with permanent `301` redirects (`sell.cash4shirts.com/*` -> `https://www.cash4shirts.com/quote`, `cash4shirts.com/:path*` -> `https://www.cash4shirts.com/:path*`).
 - **`src/components/tracking/Pixels.tsx`**, **`src/app/layout.tsx`**, **`src/lib/tracking.ts`**, **`QuoteModalProvider.tsx`**, **`QuizResult.tsx`**: Added optional GA4 `<GoogleAnalytics />` (`NEXT_PUBLIC_GA_MEASUREMENT_ID`) firing `quote_modal_open`, `quiz_step`, `quiz_result_view`, and `generate_lead` automatically once configured.
 
 ## 5. Verification Results Observed
@@ -47,4 +48,4 @@ All code changes below were committed locally on branch `aeo-seo-funnel-upgrade`
 - **Rendered local server SSR probe (`next start`):** Verified `17` live routes return HTTP `200` with expected `application/ld+json` (`LocalBusiness`, `WebSite`, `FAQPage`, `BreadcrumbList`, `BlogPosting`), canonical links, visible raw-HTML `$40` pricing, `OAI-SearchBot`/`ChatGPT-User`/`PerplexityBot`/`ClaudeBot` in `/robots.txt`, and `404` on `/blog/nonexistent-slug-check`.
 - **`python _openaeo/skills/openaeo/scripts/score_answers.py aeo`:** Exited `0` (`Recommended: 3/24 | first: 2/24 | share of voice: 4.6%`).
 - **`python _openaeo/skills/openaeo/scripts/site_check.py www.cash4shirts.com --crawl 40 --out aeo/site-check.json`:** Exited `0` against current live production (`llms_txt: 404`, `/pricing: 404`, `sitemap urls_counted: 0`, `schema_types: []`, all tested AI crawler user-agents `200`).
-- **Scope guardrails:** `vercel.json` is unmodified (`git diff --stat vercel.json` empty); commits remain local on `aeo-seo-funnel-upgrade` (never pushed or merged to `main`).
+- **Branch state:** Committed on `aeo-seo-funnel-upgrade` and pushed to `origin/aeo-seo-funnel-upgrade` (`main` untouched).

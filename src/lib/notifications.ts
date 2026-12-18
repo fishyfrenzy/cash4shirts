@@ -117,8 +117,8 @@ function jakeSmsBody(lead: LeadNotificationInput, estimate: string, local: boole
 
 function sellerSmsBody(local: boolean): string {
   const tail = local
-    ? "Jake will text you within the hour to set up a time to come look at them."
-    : "Jake will text you within the hour with prepaid shipping instructions.";
+    ? "We'll text you within the hour to set up a time to come look at them."
+    : "We'll text you within the hour with prepaid shipping instructions.";
   return `Got your submission! ${tail} Reply here anytime. — Cash4Shirts`;
 }
 
